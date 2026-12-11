@@ -3,7 +3,17 @@ const {level}=require('../combat/skill-stats.cjs');
 function duration(distancePixels,speed,second){const jf=(450*320*350-450*450*320)/350;const velocity=Math.max(450+jf/(speed-jf/450),1)*(second?1.5:1);return Math.round(Math.max(500,distancePixels/velocity*1000));}
 class Jump {
   constructor({send,world,collision,stats,effects,save,now=Date.now,schedule=setTimeout,cancel=clearTimeout,speed=()=>150}){Object.assign(this,{send,world,collision,stats,effects,save,now,schedule,cancel,speed});this.flights=new Map();this.groundCommands=new Map();}
-  pp(ws){const max=this.stats(ws.role).pp;ws.role.combat.pp=Math.max(0,Math.min(max,ws.role.combat.pp??max));return ws.role.combat.pp;}
+  // Thể lực (PP) refills over time: LOCAL rule, 1% of the maximum per second (at least 5), never while
+  // airborne. The client refills it only with Thuốc thể lực (2016 Hồi Thể Đơn, auto-supply 'isSupplySP')
+  // and shows whatever S 821/822 last said; with no refill a character hit 0 after ~100 jumps for good
+  // ("Thể lực không đủ, không thể nhảy"). ppAt is the last whole second credited.
+  pp(ws){const max=this.stats(ws.role).pp,c=ws.role.combat,now=this.now();c.pp=Math.max(0,Math.min(max,c.pp??max));
+    if(this.flights.has(ws)||c.pp>=max){c.ppAt=now;return c.pp;}
+    c.ppAt??=now;const elapsed=Math.max(0,Math.floor((now-c.ppAt)/1000));
+    if(elapsed){c.pp=Math.min(max,c.pp+elapsed*Math.max(5,Math.floor(max/100)));c.ppAt+=elapsed*1000;}
+    return c.pp;}
+  // Called from the gameplay tick: pushes S 822 when the refill changed the value.
+  regen(ws){if(!ws.ready||!ws.role?.combat)return;const before=ws.role.combat.pp,now=this.pp(ws);if(now!==before)this.send(ws,822,w=>w.i32(now).i32(this.stats(ws.role).pp));}
   allowed(ws){return ws.ready&&!!this.collision?.maps?.has(ws.role.scene)&&this.effects.permits(ws.entity,'jump')&&(ws.role.combat.hp??this.stats(ws.role).hp)>0;}
   state(ws){this.send(ws,821,w=>w.u8((this.allowed(ws)?1:0)|(level(ws.role,58007)?2:0)).i32(this.pp(ws)).i32(this.stats(ws.role).pp));this.send(ws,2760,w=>require("./jump-appearance.cjs").writeState(w,ws.role,this.now()));}
   refuse(ws,reason){this.send(ws,823,w=>w.u8(reason));this.send(ws,107,w=>w.u32(ws.role.id).i16(ws.role.x).i16(ws.role.y).u8(0));}

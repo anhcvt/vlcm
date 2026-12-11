@@ -166,6 +166,7 @@ module.exports=function({send,save,scenes,reward,onChange,onComplete=()=>{},inve
   update(ws,d,3);if(d.rewards.length||d.objectives.some(v=>v.kind===3))inventory.snapshot(ws);onChange(ws);onComplete(ws,d);
   return null;
  }
+ const NPC_FUNCTIONS=require('../../data/npc-functions.json');
  function handle(ws,id,b){
   if(![300,302,303,304,305,306,307].includes(id))return false;
   const length=({300:4,302:8,303:8,304:8,305:4,306:5,307:0})[id];if(b.length!==length)throw Error('task packet length');
@@ -177,7 +178,9 @@ module.exports=function({send,save,scenes,reward,onChange,onComplete=()=>{},inve
    // Let the existing merchant handler keep its shop menu.
    if(!rows.length&&['Thuốc','Tạp Hóa','Thợ Rèn','Gấm Vóc','Trang Sức','Luyện Ngựa','Thú Cưỡi'].includes(npc.nickname))return false;
    for(const [d] of rows)info(ws,d);
-   send(ws,320,w=>{w.i32(npc.id).i32(npc.icon||0).i32(0).u8(0).u8(rows.length);for(const [d,st] of rows)w.i32(d.id).u8(st);w.u8(0).u8(1).u8(0);});return true;
+   // Function rows (Thủ Khố, Cường hóa, Ghép, Đá Quý...): data/npc-functions.json, kind 0 = a plain function.
+   const funcs=NPC_FUNCTIONS[npc.id]||[];
+   send(ws,320,w=>{w.i32(npc.id).i32(npc.icon||0).i32(0).u8(funcs.length);for(const f of funcs)w.i32(f.id).str(f.name).u8(0);w.u8(rows.length);for(const [d,st] of rows)w.i32(d.id).u8(st);w.u8(0).u8(1).u8(0);});return true;
   }
   const npc=id===305?0:b.readInt32BE(),tid=b.readInt32BE(id===305?0:4),d=byId.get(tid);
   const act=({302:ACT.accept,303:ACT.talk,304:ACT.complete,305:ACT.abandon})[id];

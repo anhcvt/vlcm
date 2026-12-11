@@ -280,6 +280,8 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
   // docs/PROTOCOL-YEN-TIEC.md, docs/PROTOCOL-THE-MAY-MAN.md.
   const amulet = require("./amulet.cjs")({send,save,inventory,onChange:refreshAll});
   const feast = require("./feast.cjs")({send,save,roles,wedding,reward,onChange:ws=>{sheet(ws);self(ws);},onZhenqi:ws=>meridian.qi(ws)});
+  // Thủ Khố item depot (NPC function 8): C 1480-1487 / S 1470-1474, docs/NPC-FUNCTIONS.md.
+  const depot = require("./depot.cjs")({send,save,inventory,defs:new Map(require("./inventory.cjs").itemDefinitions.map(d=>[d.id,d])),onChange:ws=>{sheet(ws);self(ws);}});
   const luckycard = require("./luckycard.cjs")({send,save,inventory,onChange:ws=>inventory.snapshot(ws)});
   // Rèn trang bị: cường hóa / khảm ngọc / tẩy luyện / thiên sinh / thăng cấp on an equipped item.
   // Mutates the instance record (stars/gems/opts/innate/ascend); bonuses() reaches combat via stats().
@@ -661,6 +663,7 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
     if (amulet.handle(ws, id, b)) return true;
     if (feast.handle(ws, id, b)) return true;
     if (luckycard.handle(ws, id, b)) return true;
+    if (depot.handle(ws, id, b)) return true;
     if (drops.handle(ws, id, b)) return true;
     if (economy.handle(ws, id, b)) return true;
     if (flying.handle(ws, id, b)) return true;
@@ -855,7 +858,7 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
   const unlocks = require("./unlocks.cjs")({send});
   function tick(ws) {
     economy.tick(ws);
-    if(ws.ready&&ws.role){tasks.refresh(ws);mounts.tick(ws);mentor.tick(ws);wedding.tick(ws);arena.tick(ws);huashan.tick(ws);pvp.tick(ws);duel.tick();}
+    if(ws.ready&&ws.role){jump.regen(ws);tasks.refresh(ws);mounts.tick(ws);mentor.tick(ws);wedding.tick(ws);arena.tick(ws);huashan.tick(ws);pvp.tick(ws);duel.tick();}
     instances.tick(ws);
     vanBao.tick(ws);                              // Vạn Bảo Các giám-bảo round reveal (newer build)
     if (!ws.role || !ws.ready) return;
