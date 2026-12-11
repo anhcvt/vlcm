@@ -16,7 +16,42 @@ u8 face, u8 shopNeed
 
 Clicking a function row emits the client event `npc:function` with the row id. The client opens the matching panel itself.
 
-## The table (`server/data/npc-functions.json`, LOCAL)
+## Where the rows come from (`server/src/data/npc-menus.cjs`)
+
+1. `resolved-data/captured/npc-menus.json` holds menus captured from the original server. A captured NPC gets its real rows, and if the real menu had none, it gets none.
+   - Only plain function rows (kind 0) are sent.
+   - Shop rows (kind 1) and transfer rows (kind 2) stay in the file but are not sent, because those flows are answered elsewhere.
+2. `server/data/npc-functions.json` is the hand-built LOCAL fallback, used only for NPCs that have not been captured yet.
+
+### Capturing the real menus
+
+There is no static file to download: the CDN carries no NPC data. The original server sends the menu only in its S320 reply to C300, which the client sends when a logged-in character clicks an NPC. The capture follows the same pattern as the item-definition capture (docs/ITEM-STATS-CAPTURE.md).
+
+1. Build the paste file:
+
+   ```
+   node server/scripts/import-npc-menus.cjs bundle --out npc-capture-paste.js
+   ```
+
+   This fills in the NPC ids of every captured scene.
+2. Log in to the original game in your own tab and stand in a city.
+3. Press F12 to open DevTools, go to the Console, paste the whole file and press Enter.
+   - From then on, every NPC you click is recorded.
+   - `__npcMenuCapture.start()` sends C300, the same request a click sends, to every NPC of the current scene, one per 1.5 s. It sends nothing else.
+4. NPCs the server ignores, probably because they are too far away, are listed as `silent`. Walk closer, or go to another city, and run `start()` again; results add up.
+5. Call `__npcMenuCapture.download()`.
+6. Import the downloaded file:
+
+   ```
+   node server/scripts/import-npc-menus.cjs import npc-menu-capture-<date>.json
+   ```
+
+   The raw frames are re-parsed strictly. Quest rows are dropped, and nothing about the server, account or character is written.
+7. Run `node server/scripts/import-npc-menus.cjs report` to see what was captured. Then restart the server and commit `resolved-data/captured/npc-menus.json`.
+
+The paste file and the downloaded captures are gitignored.
+
+## The local table (`server/data/npc-functions.json`, LOCAL fallback)
 
 The original server's table that maps NPCs to functions was never captured. Each row pairs a captured NPC, as it appears in `resolved-data/scene`, with the client's own function id for the panel that its nickname names:
 

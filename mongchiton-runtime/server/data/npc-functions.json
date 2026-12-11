@@ -1,5 +1,5 @@
 {
-  "_comment": "LOCAL table (docs/NPC-FUNCTIONS.md): the function rows the S320 NPC menu lists. The original server's NPC->function table was never captured, so each row pairs an NPC with the client's own function id for the panel its nickname names. Function ids from the client: 8 Thủ Khố depot (chunk-E7EFUOWM), 5 Ghép / 6 Cường hóa / 19 Đá Quý (chunk-XO7GRDPU Synth/Forge/Gem). Names are the client's own labels for those panels (物品仓库 'Thủ Khố', 强化 'Cường hóa', 合成 'Ghép') or the NPC's nickname.",
+  "_comment": "LOCAL fallback (docs/NPC-FUNCTIONS.md), used only for NPCs missing from resolved-data/captured/npc-menus.json: the function rows the S320 NPC menu lists. The original server's NPC->function table was never captured, so each row pairs an NPC with the client's own function id for the panel its nickname names. Function ids from the client: 8 Thủ Khố depot (chunk-E7EFUOWM), 5 Ghép / 6 Cường hóa / 19 Đá Quý (chunk-XO7GRDPU Synth/Forge/Gem). Names are the client's own labels for those panels (物品仓库 'Thủ Khố', 强化 'Cường hóa', 合成 'Ghép') or the NPC's nickname.",
   "1080": [{ "id": 8, "name": "Thủ Khố" }],
   "1732": [{ "id": 8, "name": "Thủ Khố" }],
   "1709": [{ "id": 6, "name": "Cường hóa" }],

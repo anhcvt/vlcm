@@ -274,6 +274,7 @@ Tắt game server và sao lưu file state trước khi nạp.
 - **Full kungfu names** (`client-patches.cjs`, user decision): "Độc Cô 9 Kiếm" / "GL 18 Chưởng" become "Độc Cô Cửu Kiếm" / "Giáng Long Thập Bát Chưởng" on the Công pháp tabs, the GL18 title and the lực chiến lines (readable client); `kungfu.css` lets those tab buttons wrap to two lines.
 - **Stamina regenerates** (`movement/jump.cjs`, local rule): PP refills on the ground, by 1% of max per second (at least 5). Before this, a few Khinh công jumps (Shift + left click) drained it for good and the client refused with "Thể lực không đủ".
 - **Function NPCs work** (`data/npc-functions.json`, `docs/NPC-FUNCTIONS.md`): S320 now lists function rows. Thủ Khố, Cường Hóa, Ghép and Đá Quý in Tương Dương open their panels. Synth (C713) and gem merge (C709) are not implemented yet.
+- **Real NPC menus can be captured** (`scripts/capture-npc-menus.browser.js`, `import-npc-menus.cjs`): run it in your own tab of the original game. The importer writes `resolved-data/captured/npc-menus.json`, which takes precedence over the local table per NPC.
 - **Thủ Khố depot** (`gameplay/depot.cjs`): open, store, fetch, arrange, sort, expand (free) and copper save/take. The mount depot answers "Hệ thống chưa hỗ trợ tính năng này!".
 
 **2026-12-11: kill blows and walls**

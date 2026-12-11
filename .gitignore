@@ -10,6 +10,8 @@ mongchiton-runtime/server/storage/**/*.tmp
 # downloaded capture are operator inputs; only resolved-data/captured/item-defs.json is committed.
 mongchiton-runtime/**/capture-paste.js
 mongchiton-runtime/**/item-def-capture-*.json
+mongchiton-runtime/**/npc-capture-paste.js
+mongchiton-runtime/**/npc-menu-capture-*.json
 # Older local sibling copy (contains a private token in its config); never tracked. The runtime is mongchiton-runtime/.
 mongchiton_UI/
 mongchiton_UI.rar
