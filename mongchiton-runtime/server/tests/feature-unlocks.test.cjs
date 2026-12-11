@@ -81,19 +81,29 @@ const READABLE_SITES = [
 ];
 const readable = (file) => fsSync.readFileSync(path.join(__dirname, '../../client-readable', file), 'utf8');
 
-test('the patch list is empty, so every client file is served as mirrored', () => {
-  assert.deepEqual(PATCHES, []);
-  const patcher = createPatcher({ enabled: true, warn: () => assert.fail('no warning expected') });
-  assert.deepEqual(patcher.files, []);
+test('the quest-gate sites are served as mirrored; only the full kungfu names are patched', () => {
+  assert.deepEqual(PATCHES.map(p => p.id), ['kf-tab-dugu', 'kf-tab-gl18', 'gl18-title', 'power-gl18', 'power-dugu', 'kf-tab-wrap']);
+  const patcher = createPatcher({ enabled: true, warn: (m) => assert.fail('no warning expected: ' + m) });
+  // The quest-gate call sites survive the patching untouched.
+  for (const [file, site] of READABLE_SITES) assert.equal(count(patcher.apply(file, readable(file), 'readable').text, site), 1, site);
+  for (const [file, site] of ORIGINAL_SITES) assert.equal(count(patcher.apply(file, mirror(file), 'original').text, site), 1, site);
+  // Every kungfu-name patch matches exactly once in the form it targets, and the full names are served.
+  for (const file of patcher.files) {
+    const css = file.endsWith('.css'), text = css ? mirror(file) : readable(file);
+    const out = patcher.apply(file, text, css ? undefined : 'readable');
+    assert.equal(out.applied.length, PATCHES.filter(p => p.file === file).length, file);
+    assert.doesNotMatch(out.text, /GL 18 Chưởng|Độc Cô 9 Kiếm/, file);
+  }
+  assert.match(patcher.apply('v/7c1bebf98598/src/main.js', readable('v/7c1bebf98598/src/main.js'), 'readable').text, /label: "Giáng Long Thập Bát Chưởng"/);
   for (const [file, site] of ORIGINAL_SITES) {
     const text = mirror(file);
     assert.equal(count(text, site), 1, site);
-    assert.deepEqual(patcher.apply(file, text), { text, applied: [], etag: null }, file);
+    assert.deepEqual(patcher.apply(file, text, 'original'), { text, applied: [], etag: null }, file);
   }
   for (const [file, site] of READABLE_SITES) {
     const text = readable(file);
     assert.equal(count(text, site), 1, site);
-    assert.deepEqual(patcher.apply(file, text, 'readable'), { text, applied: [], etag: null }, file);
+    if (!patcher.files.includes(file)) assert.deepEqual(patcher.apply(file, text, 'readable'), { text, applied: [], etag: null }, file);
   }
 });
 
@@ -147,7 +157,7 @@ function frame(id, body) { const b = Buffer.alloc(6 + body.length); b.writeUInt1
 const delay = (ms) => new Promise((r) => setTimeout(r, ms));
 async function until(fn) { for (let i = 0; i < 300; i++) { const v = fn(); if (v) return v; await delay(10); } throw Error('timed out'); }
 
-test('a real server reports the features at login and serves the mirrored client unchanged', { timeout: 60000 }, async () => {
+test('a real server reports the features at login and serves the client with only the kungfu-name patches', { timeout: 60000 }, async () => {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'mct-unlocks-'));
   const kids = [], sockets = [];
   const serve = async (port, extra) => {
@@ -186,11 +196,14 @@ test('a real server reports the features at login and serves the mirrored client
     for (const file of new Set(READABLE_SITES.map(([f]) => f))) {
       const onRes = await get(41711, file), offRes = await get(41712, file);
       const on = await onRes.text(), off = await offRes.text();
-      assert.equal(on, off, file + ' is not patched');
-      assert.equal(on, readable(file), file + ' is served as generated');
+      // main.js carries the kungfu-name patches (client-patches.cjs); the others are served as generated.
+      if (PATCHES.some(p => p.file === file)) assert.notEqual(on, off, file + ' is patched');
+      else assert.equal(on, off, file + ' is not patched');
+      assert.equal(off, readable(file), file + ' is served as generated with the layer off');
       for (const [f, site] of READABLE_SITES) if (f === file) assert.equal(count(on, site), 1, site);
       assert.match(onRes.headers.get('etag'), /^"vlcm-r-[0-9a-f]{20}"$/);
-      assert.equal(onRes.headers.get('etag'), offRes.headers.get('etag'), 'same bytes, same ETag');
+      if (on === off) assert.equal(onRes.headers.get('etag'), offRes.headers.get('etag'), 'same bytes, same ETag');
+      else assert.notEqual(onRes.headers.get('etag'), offRes.headers.get('etag'), 'other bytes, other ETag');
     }
     // An unpatched file is identical on both servers.
     const other = 'v/7c1bebf98598/src/chunk-BL6TMPPL.js';

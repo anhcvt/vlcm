@@ -163,6 +163,18 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
     r.wallet ??= {gold:1000,locked:0};
     r.inventory ??= { pages: 1, slots: [ { slot: 100, id: 900001, count: 20 }, { slot: 101, id: 900002, count: 20 } ], cooldown: 0, originalCatalogVersion: CATALOG_VERSION };
   }
+  // The client draws a bag or worn record only once it holds the item's S240 definition, and its bag and
+  // character panels never ask for one (only shops, mail, achievements... call askDefs). The login S240
+  // carries the core catalog alone, so a held publisher item (e.g. admin gear 101121) showed as an empty
+  // slot with just its star badge. held() sends, before any S241, the defs of held ids this socket has
+  // not been given yet (plus their quality colours), in frames that stay under the u16 frame cap.
+  const DEFS_PER_FRAME=150;
+  function held(ws, items) {
+    const sent=ws.defsSent||(ws.defsSent=new Set(loginDefs.map(d=>d.id)));
+    const missing=[];
+    for(const it of items){if(sent.has(it.id))continue;const d=defById.get(it.id);if(d){sent.add(d.id);missing.push(d);}}
+    for(let i=0;i<missing.length;i+=DEFS_PER_FRAME){const part=missing.slice(i,i+DEFS_PER_FRAME);definitions(ws,part);qualities(ws,part);}
+  }
   function definitions(ws, list = loginDefs) {
     send(ws, 240, w => {
       w.u16(list.length);
@@ -184,7 +196,7 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
   // preset stars/opts/hidden. Sets the tooltip name colour of every def whose quality is known.
   // Sent once the scene is ready (app.cjs, for the login defs) and after a C1663 DefAsk (for the asked
   // ids). `list` defaults to the login defs, the only ones the client holds at scene-ready.
-  function qualities(ws, list = loginDefs) {
+  function qualities(ws, list = ws.defsSent ? [...ws.defsSent].map(id=>defById.get(id)).filter(Boolean) : loginDefs) {
     const known=list.filter(d=>d.quality>0);
     if(!known.length)return;
     send(ws,1442,w=>{w.u16(known.length);for(const d of known)w.i32(d.id).u16(d.grade||0);for(const d of known)w.u8(d.quality);for(let i=0;i<known.length;i++)w.u8(0).u8(0).u8(0);});
@@ -192,6 +204,7 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
   function snapshot(ws) {
     init(ws.role);
     const inv = ws.role.inventory;
+    held(ws, inv.slots.filter(it=>it.slot>=100));
     send(ws, 241, w => {
       w.u8(2).u8(inv.pages).u16(inv.slots.filter(it=>it.slot>=100).length);
       for(const it of inv.slots.filter(it=>it.slot>=100)) { w.i16(it.slot).i32(it.id).i32(it.count).u8(qualityOf(it)).u8(1); writeInstanceTail(w,it); }
@@ -199,6 +212,7 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
   }
   function body(ws) {
     const worn=ws.role.inventory.slots.filter(it=>it.slot<100);
+    held(ws, worn);
     send(ws,241,w=>{
       w.u8(1).u8(1).u16(worn.length);
       for(const it of worn) { w.i16(it.slot).i32(it.id).i32(1).u8(qualityOf(it)).u8(1); writeInstanceTail(w,it); }
@@ -267,7 +281,7 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
     send(ws,852,w=>w.i32(d.id).u8(1).u8(key==='locked'?2:1).i32(count));return true;
   }
   function login(ws) {
-    init(ws.role); definitions(ws);menus(ws);
+    init(ws.role); definitions(ws);menus(ws);held(ws,ws.role.inventory.slots);
     // Keep expansion free on the local server, including the original paid tiers.
     send(ws, 1441, w => {
       w.u8(MAX_PAGES - 1);
@@ -378,7 +392,8 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
     // colours. This is how the client fills in publisher items it meets in shops, bags, drops and mail.
     if(id===1663) { if(!b.length || b.length!==1+b[0]*4) throw Error('item definitions length');
       const asked=[]; for(let i=0;i<b[0];i++){const d=defById.get(b.readInt32BE(1+i*4)); if(d)asked.push(d);}
-      definitions(ws,asked);menus(ws);qualities(ws,asked); return true; }
+      definitions(ws,asked);menus(ws);qualities(ws,asked);
+      const sent=ws.defsSent||(ws.defsSent=new Set(loginDefs.map(d=>d.id)));for(const d of asked)sent.add(d.id); return true; }
     if(id===269) { if(b.length!==4) throw Error('item desc length'); const itemId=b.readInt32BE();send(ws,249,w=>w.i32(itemId).str(description(itemId))); return true; }
     const sizes={260:10,261:5,262:2,263:6,264:0,265:0};
     if(b.length!==sizes[id]) throw Error('inventory packet length');

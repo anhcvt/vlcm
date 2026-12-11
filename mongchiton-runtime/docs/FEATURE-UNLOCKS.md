@@ -74,11 +74,17 @@ warning is logged (`[client-patches] <file>: <id> (khớp N lần, cần đúng 
 disables the layer. Every text response carries `Cache-Control: no-cache` and an `ETag` of the
 bytes served, patched or not (304 on `If-None-Match`; docs/CLIENT-CHUNKS.md).
 
-**The patch list is empty since 2026-12-11.** The five patches that rewrote the quest copy into
+**No quest-copy patches since 2026-12-11.** The five patches that rewrote the quest copy into
 level copy (`anqi-tip`, `bow-tip`, `anqi-view-none`, `dantian-tip`, `dantian-guide`) were removed
-together with the level grants, so the client shows its original text again and every served file
-is byte-identical with the layer on or off (`tests/feature-unlocks.test.cjs` checks this). The
-machinery stays for a future fix that cannot be made on the server.
+together with the level grants, so the client shows its original quest text again
+(`tests/feature-unlocks.test.cjs` checks the call sites are served untouched).
+
+The only patches are the **full kungfu names** (user decision): the client abbreviates them as
+"Độc Cô 9 Kiếm" / "GL 18 Chưởng" on the Công pháp tab buttons (`main.js` `Bi[]`), the GL18 panel
+title (chunk-TT4VHDC7) and the two lực chiến lines (chunk-E7IVD3HZ); they are served as
+"Độc Cô Cửu Kiếm" / "Giáng Long Thập Bát Chưởng", the names the client's own tips use. These JS
+patches target the readable client only. `kungfu.css` lets a tab button wrap to two lines, since the
+80 px nowrap button is why the client shortened the names.
 
 ## Level gates
 

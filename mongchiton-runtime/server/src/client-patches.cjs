@@ -12,15 +12,36 @@
 // Give such a patch `variant: 'readable'` or `'original'`; a patch without one applies to both. The
 // key is always the mirror path. docs/CLIENT-CHUNKS.md.
 //
-// The list is empty: the five patches that rewrote the quest-gate copy (Ám khí, Cung tên, the Ám khí
-// inspect text, the Đan điền tab tooltip and its guide step) were removed when those systems went back
-// to the original Trưởng Lão quests (508, 509, 510), so the client shows its own text again. The
-// machinery stays for any future patch. See docs/FEATURE-UNLOCKS.md.
+// The five patches that rewrote the quest-gate copy (Ám khí, Cung tên, the Ám khí inspect text, the
+// Đan điền tab tooltip and its guide step) were removed when those systems went back to the original
+// Trưởng Lão quests (508, 509, 510), so the client shows its own text again (docs/FEATURE-UNLOCKS.md).
+//
+// Full kungfu names (user decision, 2026-12-11): the Mộng Chí Tôn client abbreviates Độc Cô Cửu Kiếm
+// and Giáng Long Thập Bát Chưởng as "Độc Cô 9 Kiếm" / "GL 18 Chưởng" on the Công pháp tab buttons, the
+// GL18 panel title and the two lực chiến lines; its own tips and notices use the full names. The tab
+// buttons are 80 px wide with nowrap, which is why the client shortened them, so kungfu.css lets a
+// button wrap to two lines (one-line buttons keep their 20 px height). Readable form only for the JS:
+// with CLIENT_READABLE=0 the encoded strings are left as they are.
 const crypto = require('crypto');
 
 const BUILD = 'v/7c1bebf98598/src/';
+const DUGU = 'Độc Cô Cửu Kiếm', GL18 = 'Giáng Long Thập Bát Chưởng';
 // Each entry: { id, file: BUILD + '<chunk>.js', find: "<exact text>", replace: "<text>", variant? }.
-const PATCHES = Object.freeze([]);
+const PATCHES = Object.freeze([
+  { id: 'kf-tab-dugu', file: BUILD + 'main.js', variant: 'readable',
+    find: 'label: "Độc Cô 9 Kiếm",', replace: `label: "${DUGU}",` },
+  { id: 'kf-tab-gl18', file: BUILD + 'main.js', variant: 'readable',
+    find: 'label: "GL 18 Chưởng",', replace: `label: "${GL18}",` },
+  { id: 'gl18-title', file: BUILD + 'chunk-TT4VHDC7.js', variant: 'readable',
+    find: 'title: "GL 18 Chưởng",', replace: `title: "${GL18}",` },
+  { id: 'power-gl18', file: BUILD + 'chunk-E7IVD3HZ.js', variant: 'readable',
+    find: '"GL 18 Chưởng cộng:  "', replace: `"${GL18} cộng: "` },
+  { id: 'power-dugu', file: BUILD + 'chunk-E7IVD3HZ.js', variant: 'readable',
+    find: '"Độc Cô 9 Kiếm cộng: "', replace: `"${DUGU} cộng: "` },
+  { id: 'kf-tab-wrap', file: 'v/7c1bebf98598/css/kungfu.css',
+    find: '.kf-menu-btn{position:relative;isolation:isolate;width:80px;height:20px;padding:0;border:0;background:none;color:var(--c-blue50);text-align:center;line-height:19px;white-space:nowrap;cursor:pointer}',
+    replace: '.kf-menu-btn{position:relative;isolation:isolate;width:80px;min-height:20px;height:auto;padding:3px 2px;border:0;background:none;color:var(--c-blue50);text-align:center;line-height:14px;white-space:normal;cursor:pointer}' },
+]);
 
 function count(text, find) {
   let n = 0;
