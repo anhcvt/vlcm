@@ -53,8 +53,10 @@ test('every icon and avatar the catalog references is in the mirror or a known C
     if (file.startsWith('res/')) assert.equal(plainOk(file), true, file);
     else assert.equal(avatarOk(file), true, file);
   }
-  for (const d of createInventory.itemDefinitions) {
-    // Present on disk, or a known CDN 404 (the publisher catalog references icons that genuinely 404).
+  // The project's own items must ship their small icon in the committed mirror. The captured publisher
+  // catalog's icons (res/data/ico_jpg|ico_big) are a re-fetchable LOCAL cache — gitignored, back-filled
+  // from the CDN on demand — so, like publisher avatars above, they are not required to be committed.
+  for (const d of createInventory.coreDefinitions) {
     if (d.icon) assert.ok(plainOk(`res/data/ico_jpg/icon_${d.icon}.jpg`), `${d.id} small icon ${d.icon}`);
   }
   // The client renders an item's avatar only through a kind-5 look (section 2 above), never the S240
