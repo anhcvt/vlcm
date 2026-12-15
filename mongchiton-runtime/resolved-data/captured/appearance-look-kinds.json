@@ -1,0 +1,21 @@
+{
+  "_doc": "Original-server mapping from equipment position -> S116 look kind, plus the avatar source. Derived empirically: (1) own live character g.self.look, (2) decoding a full-gear leaderboard character's inspect packet S513 (rank.store.requestPlayer, which returns stored data even for offline players). The ORIGINAL server computes S116 look entries from worn gear; the mirror client only renders them. Only gear positions whose item carries a model>0 produce a look entry (weapon slots + body + 神器); accessories (helmet/belt/gloves/boots/necklace/ring/玉佩 = positions 4-13,16) have model 0 and draw nothing.",
+  "_evidence": {
+    "ownChar [12]Army24": "look [{k1,216=pos1 Mộc Côn},{k8,152=pos3 Bì Giáp},{k9,280=pos2 Điểm Cang Thương},{k2,352=mount}]",
+    "fullGear [11]ĐenHoàLong (S513 decode)": "worn pos1 Thừa Thiền m219, pos2 Lịch Tuyền Thương m281, pos3 Bồ Đề Giáp m7778304, pos14 Hổ Dực 神器 m7778307, pos4-13/16 model0; look [{k5,10109 back-weapon},{k1,7778307},{k11,7778307},{k8,7778304},{k9,281},{k2,247 mount}]"
+  },
+  "_verified": "Confirmed by decoding S513 inspect packets of 25 full-gear leaderboard characters (rank.store.requestPlayer): pos1->kind1 on 17 chars, pos2->kind9 on 16, pos3->kind8 on 25/25. Special-weapon positions 14/17/18 all showed kind 11 + kind-1 override. Every one of the 132 distinct worn items across those 25 chars was present in the captured catalog.",
+  "positionToKind": {
+    "1": { "kind": 1, "note": "vũ khí tay (weapon). avatar = item.model. OVERRIDDEN by a special weapon (14/17/18): when one is worn, kind 1 shows its model instead of pos1's." },
+    "2": { "kind": 9, "note": "vũ khí phụ / thứ 2. avatar = item.model." },
+    "3": { "kind": 8, "note": "giáp thân (body armor). avatar = item.model." },
+    "14": { "kind": 11, "note": "神器 (thần khí) — special weapon. avatar = item.model. ALSO takes over kind 1." },
+    "17": { "kind": 11, "note": "游龙之刃 — special weapon, same behaviour as 神器 (kind 11 + kind-1 override)." },
+    "18": { "kind": 11, "note": "轩辕剑 — special weapon, same behaviour as 神器 (kind 11 + kind-1 override)." }
+  },
+  "noLookPositions": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16],
+  "noLookNote": "these accessory slots have model 0 in the captured catalog and never appear in a look list — equipping them must NOT change appearance",
+  "kindsOwnedByNonGear": { "2": "mount", "5": "cung/ống tiêu back", "6": "aura", "7": "meditating", "30": "fight-mount", "52": "realm", "53": "lăng ba", "56": "mount-skin" },
+  "stillUnknown": "positions 15 (玉佩?), 17 (游龙之刃), 18 (轩辕剑), 19 (弓) — not present on the two sample characters. 17/18/19 are special weapons that likely map to kind 1 or 5 like 神器/cung; confirm from a character that wears them before shipping those rows.",
+  "implementationHint": "appearance.cjs gearLooks(): for worn gear (slots<100) with def.model>0, emit {kind: positionToKind[position].kind, avatar: def.model}, unless a non-gear kind above already holds that kind. Apply the 神器->kind1 override: when pos14 is worn, its model wins kind 1."
+}

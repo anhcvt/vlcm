@@ -1,0 +1,7 @@
+{
+ "_comment": "LIVE S320 capture from production build 0d9fd47ae15f via g.interact(entity) walk-to-NPC + Talk(C300). Scene 20002 Tương Dương, 40 NPCs. funcs/tasks/trans/shopType decoded with npc-menu-wire layout. Function-row assignment that the server gates behind proximity — the data npc-menus.json needs.",
+ "scene": 20002,
+ "name": "Tương Dương",
+ "build": "0d9fd47ae15f",
+ "menus": []
+}

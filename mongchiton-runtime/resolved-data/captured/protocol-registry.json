@@ -1,0 +1,3699 @@
+{
+ "build": "0d9fd47ae15f",
+ "capturedAt": "2026-12-11",
+ "note": "S2C packet ids from live client socket.handlers Map (615). name/fields filled as confirmed from client source or captured bodies.",
+ "count": 615,
+ "packets": {
+  "101": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "102": {
+   "direction": "S2C",
+   "name": "scene ready",
+   "fields": null,
+   "seen": false
+  },
+  "103": {
+   "direction": "S2C",
+   "name": "AOI enter",
+   "fields": null,
+   "seen": true
+  },
+  "104": {
+   "direction": "S2C",
+   "name": "AOI leave",
+   "fields": null,
+   "seen": true
+  },
+  "105": {
+   "direction": "S2C",
+   "name": "entity move",
+   "fields": null,
+   "seen": true
+  },
+  "106": {
+   "direction": "S2C",
+   "name": "AOI update",
+   "fields": null,
+   "seen": true
+  },
+  "107": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "108": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "109": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "110": {
+   "direction": "S2C",
+   "name": "HP update",
+   "fields": null,
+   "seen": true
+  },
+  "111": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "112": {
+   "direction": "S2C",
+   "name": "chat message",
+   "fields": null,
+   "seen": true
+  },
+  "113": {
+   "direction": "S2C",
+   "name": "stats/attr",
+   "fields": null,
+   "seen": true
+  },
+  "114": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "115": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "116": {
+   "direction": "S2C",
+   "name": "entity move aux",
+   "fields": null,
+   "seen": true
+  },
+  "117": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "118": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "119": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "210": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "211": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "212": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "213": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "214": {
+   "direction": "S2C",
+   "name": "face/dir",
+   "fields": null,
+   "seen": true
+  },
+  "215": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "216": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "217": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "218": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "219": {
+   "direction": "S2C",
+   "name": "move step",
+   "fields": null,
+   "seen": true
+  },
+  "240": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "241": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "242": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "243": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "244": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "245": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "246": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "247": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "248": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "249": {
+   "direction": "S2C",
+   "name": "item describe (S249)",
+   "fields": null,
+   "seen": false
+  },
+  "250": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "251": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "252": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "253": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "254": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "255": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "320": {
+   "direction": "S2C",
+   "name": "NPC menu (Menu)",
+   "fields": null,
+   "seen": false
+  },
+  "321": {
+   "direction": "S2C",
+   "name": "NPC menu aux",
+   "fields": null,
+   "seen": false
+  },
+  "322": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "323": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "324": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "325": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "326": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "360": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "361": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "362": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "363": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "380": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "381": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "400": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "402": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "403": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "404": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "405": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "406": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "410": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "411": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "412": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "413": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "414": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "415": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "416": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "417": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "435": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "436": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "437": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "438": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "439": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "440": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "441": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "475": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "476": {
+   "direction": "S2C",
+   "name": "entity name",
+   "fields": null,
+   "seen": true
+  },
+  "477": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "478": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "479": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "480": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "481": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "482": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "483": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "484": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "485": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "486": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "510": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "511": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "512": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "513": {
+   "direction": "S2C",
+   "name": "inspect player (S513)",
+   "fields": null,
+   "seen": false
+  },
+  "514": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "515": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "550": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "551": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "552": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "553": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "554": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "555": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "556": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "557": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "558": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "559": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "560": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "580": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "581": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "582": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "583": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "584": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "585": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "586": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "587": {
+   "direction": "S2C",
+   "name": "player title",
+   "fields": null,
+   "seen": true
+  },
+  "593": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "594": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "595": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "596": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "597": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "598": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "599": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "600": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "601": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "610": {
+   "direction": "S2C",
+   "name": "combat/skill event",
+   "fields": null,
+   "seen": true
+  },
+  "611": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "612": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "613": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "614": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "615": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "616": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "617": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "670": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "671": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "672": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "673": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "674": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "675": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "678": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "679": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "680": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "681": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "688": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "695": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "720": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "721": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "722": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "723": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "724": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "725": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "726": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "727": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "728": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "734": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "735": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "747": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "750": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "751": {
+   "direction": "S2C",
+   "name": "timer/event",
+   "fields": null,
+   "seen": true
+  },
+  "752": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "753": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "754": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "755": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "756": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "757": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "758": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "759": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "770": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "771": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "772": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "773": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "774": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "778": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "779": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "781": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "782": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "783": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "785": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "786": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "787": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "789": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "790": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "791": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "792": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "793": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "794": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "795": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "805": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "809": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "810": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "811": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "812": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "813": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "814": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "815": {
+   "direction": "S2C",
+   "name": "entity id ping",
+   "fields": null,
+   "seen": true
+  },
+  "816": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "817": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "818": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "819": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "820": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "821": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "822": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "823": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "824": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "825": {
+   "direction": "S2C",
+   "name": "counter",
+   "fields": null,
+   "seen": true
+  },
+  "839": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "850": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "851": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "852": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "853": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "854": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "855": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "871": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "872": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "873": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "874": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "875": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "876": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "877": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "879": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "881": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "883": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "886": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "888": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "890": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "892": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "894": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "896": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "898": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "899": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "920": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "921": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "922": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "923": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "924": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "925": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "926": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "927": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "928": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "929": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "930": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "931": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "932": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "933": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "934": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "936": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "937": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "938": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "970": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "971": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "972": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "973": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "974": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1010": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1011": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1012": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1013": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1060": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1061": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1062": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1063": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1064": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1065": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1066": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1067": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1068": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1069": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1070": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1071": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1072": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1073": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1074": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1082": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1083": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1091": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1092": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1093": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1094": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1101": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1102": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1106": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1107": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1125": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1126": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1127": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1130": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1131": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1132": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1133": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1134": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1135": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1141": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1142": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1175": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1176": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1177": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1178": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1179": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1187": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1188": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1190": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1191": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1193": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1194": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1196": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1210": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1211": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1212": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1213": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1214": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1215": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1216": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1260": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1261": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1262": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1263": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1264": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1265": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1300": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1301": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1302": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1303": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1304": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1305": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1306": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1307": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1308": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1310": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1311": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1312": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1313": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1314": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1315": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1316": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1317": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1318": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1319": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1320": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1350": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1351": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1352": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1353": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1354": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1355": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1356": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1370": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1371": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1400": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1401": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1404": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1405": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1406": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1440": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1441": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1442": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1470": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1471": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1472": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1473": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1474": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1510": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1511": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1512": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1513": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1565": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1566": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1600": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1601": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1602": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1603": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1604": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1605": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1606": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1607": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1608": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1609": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1610": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1611": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1612": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1613": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1614": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1615": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1616": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1617": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1618": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1620": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1660": {
+   "direction": "S2C",
+   "name": "item defs",
+   "fields": null,
+   "seen": false
+  },
+  "1662": {
+   "direction": "S2C",
+   "name": "item defs aux",
+   "fields": null,
+   "seen": false
+  },
+  "1710": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1711": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1712": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1713": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1730": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1731": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1732": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1733": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1770": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1771": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1772": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1773": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1774": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1780": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1795": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1796": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1820": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1821": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1822": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1823": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1824": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1850": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1851": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1852": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1853": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1910": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1911": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1912": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1913": {
+   "direction": "S2C",
+   "name": "small counter",
+   "fields": null,
+   "seen": true
+  },
+  "1960": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1961": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1962": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1963": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1964": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1965": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1966": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1967": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1973": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1974": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "1990": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2060": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2090": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2091": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2092": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2093": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2094": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2095": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2140": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2141": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2142": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2143": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2180": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2181": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2210": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2211": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2212": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2213": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2214": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2215": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2260": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2261": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2262": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2263": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2264": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2290": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2291": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2292": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2293": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2340": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2341": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2342": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2343": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2344": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2380": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2381": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2382": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2420": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2421": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2422": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2423": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2424": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2460": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2510": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2511": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2530": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2620": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2621": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2622": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2623": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2624": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2625": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2626": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2627": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2628": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2629": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2630": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2643": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2644": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2646": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2647": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2650": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2680": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2705": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2745": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2746": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2760": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2770": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2780": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2781": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2782": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2783": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2784": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2785": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2786": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2800": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2801": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2802": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2803": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2804": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2805": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2806": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2807": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2808": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2809": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2850": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2851": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2890": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2891": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2925": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2948": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2980": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2981": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2982": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2983": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2984": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2985": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2986": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2987": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2988": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2989": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2990": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2991": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2992": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2993": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2994": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "2995": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3020": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3022": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3024": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3026": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3041": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3043": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3071": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3072": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3073": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3115": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3116": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3117": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3121": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3150": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3152": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3155": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3156": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3161": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3170": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3172": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3176": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3181": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3183": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3185": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3191": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3231": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "3251": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "10002": {
+   "direction": "S2C",
+   "name": "heartbeat/tick",
+   "fields": null,
+   "seen": true
+  },
+  "10681": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "13742": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "14882": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "15922": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50612": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50614": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50618": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50622": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50626": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50634": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50640": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50644": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50646": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50648": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50650": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50656": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50660": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50662": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50664": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50686": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50690": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50692": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50694": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "50698": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "52192": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "52194": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "52196": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "53902": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "53904": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "53906": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "54302": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "54306": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "55602": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "55606": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "55702": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "55704": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "56102": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "56106": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "56108": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "57262": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "57264": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "57265": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "57382": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "57384": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "57386": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "58252": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "58256": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "58302": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "58328": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "73502": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "73506": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "74276": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  },
+  "74277": {
+   "direction": "S2C",
+   "name": null,
+   "fields": null,
+   "seen": false
+  }
+ },
+ "seenCount": 18
+}

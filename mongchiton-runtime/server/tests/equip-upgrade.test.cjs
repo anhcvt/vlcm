@@ -259,7 +259,9 @@ test("innate and ascend raise their instance bytes and feed the stat sum", () =>
   const inn = harness([{ slot: 3, id: ARMOR, count: 1 }, { slot: 100, id: INNATE, count: 10 }], { random: () => 0 });
   inn.m.handle(inn.ws, 704, innateBody(3, ARMOR));
   assert.equal(inn.item(3).innate, 1);
-  assert.equal(createEquip.bonuses(inn.role).crit, cfg.innate.critInc[0]);
+  // Thiên sinh scales the item's real base stats like the client ($t: ceil(base x level / 100)).
+  // ARMOR (900102) has defence 12, so innate level 1 adds ceil(12/100)=1 to defence (not a flat crit curve).
+  assert.equal(createEquip.bonuses(inn.role).def, Math.ceil((12 * 1) / 100));
 
   const asc = harness([{ slot: 1, id: WEAPON, count: 1 }, { slot: 100, id: ASCEND, count: 20 }], { random: () => 0 });
   asc.m.handle(asc.ws, 717, ascendBody(WEAPON, 1, ASCEND));

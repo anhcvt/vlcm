@@ -1,5 +1,6 @@
 mongchiton-runtime.zip
 node_modules/
+node_modules_UI/
 mongchiton-runtime/server/storage/backups/*.sql
 .runtime/
 .local/
@@ -15,3 +16,11 @@ mongchiton-runtime/**/npc-menu-capture-*.json
 # Older local sibling copy (contains a private token in its config); never tracked. The runtime is mongchiton-runtime/.
 mongchiton_UI/
 mongchiton_UI.rar
+# Bulk CDN assets fetched by server/scripts/fetch-assets.cjs: large binary resources (encrypted
+# avatar/map/bgm under rese/, item/skill icons, audio) kept locally so the game runs offline
+# (OFFLINE=1) but NOT committed to this public repo. Files already tracked stay tracked; these rules
+# only keep newly fetched assets (~22k files, several GB) out of git.
+mongchiton-runtime/client/cdn-mct.tepaylink.vn/h5/rese/
+mongchiton-runtime/client/cdn-mct.tepaylink.vn/h5/res/data/ico_big/
+mongchiton-runtime/client/cdn-mct.tepaylink.vn/h5/res/data/ico_jpg/
+mongchiton-runtime/client/cdn-mct.tepaylink.vn/h5/v/*/audio/

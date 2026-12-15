@@ -1,6 +1,6 @@
 {
  "build": "7c1bebf98598",
- "decryptedAt": "2026-11-30T06:26:45.655Z",
+ "decryptedAt": "2026-12-11T19:40:36.791Z",
  "files": [
   {
    "name": "amulet.json",
@@ -76,7 +76,7 @@
    "name": "m-bando.json",
    "file": "rese/1/07/40cc8dda2776b7922b6a5d1731e6a8.vres",
    "status": "ok",
-   "source": "upstream",
+   "source": "mirror",
    "bytes": 5686
   },
   {

@@ -1,0 +1,1596 @@
+{
+ "build": "0d9fd47ae15f",
+ "capturedAt": "2026-12-15",
+ "visited": [
+  20003,
+  20004,
+  20021,
+  20022,
+  20023,
+  20005,
+  20019,
+  20007,
+  20008,
+  20163,
+  20165,
+  20164,
+  20166,
+  20020,
+  20160,
+  20002,
+  20028,
+  20027,
+  20024,
+  20016,
+  20017,
+  20006,
+  20009,
+  20172,
+  20173,
+  20010,
+  20011,
+  20001,
+  20029,
+  20030,
+  20012
+ ],
+ "menus": [
+  {
+   "npcId": 1130,
+   "bigIcon": 2104,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1140,
+   "bigIcon": 2095,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1160,
+   "bigIcon": 2111,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1080,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 8,
+     "name": "Thủ Khố",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1090,
+   "bigIcon": 2081,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1100,
+   "bigIcon": 2075,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1110,
+   "bigIcon": 2092,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1120,
+   "bigIcon": 2072,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 20,
+     "name": "Xá Lợi Phù",
+     "kind": 0
+    },
+    {
+     "id": 21,
+     "name": "Chế tạo [Thần Long Phù]",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1638,
+   "bigIcon": 2960,
+   "shopType": 1,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1639,
+   "bigIcon": 2090,
+   "shopType": 4,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1640,
+   "bigIcon": 3517,
+   "shopType": 3,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1641,
+   "bigIcon": 2085,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 17,
+     "name": "Thu thập đồ cổ",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1642,
+   "bigIcon": 2085,
+   "shopType": 2,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1643,
+   "bigIcon": 2947,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1647,
+   "bigIcon": 2106,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [
+    {
+     "id": 505,
+     "state": 0
+    },
+    {
+     "id": 506,
+     "state": 0
+    },
+    {
+     "id": 507,
+     "state": 0
+    },
+    {
+     "id": 603,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1648,
+   "bigIcon": 2079,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1649,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1650,
+   "bigIcon": 2090,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [
+    {
+     "id": 2001,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1651,
+   "bigIcon": 2080,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 502,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1652,
+   "bigIcon": 3516,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1653,
+   "bigIcon": 3516,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1654,
+   "bigIcon": 3516,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1655,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 15,
+     "name": "Tẩy điểm",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1656,
+   "bigIcon": 2105,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 16,
+     "name": "Phó bản",
+     "kind": 0
+    },
+    {
+     "id": 37,
+     "name": "Cổ Mộ Mật Thất",
+     "kind": 2
+    },
+    {
+     "id": 39,
+     "name": "Viên Nguyệt",
+     "kind": 2
+    }
+   ],
+   "tasks": [],
+   "trans": [
+    {
+     "func": 37,
+     "sceneId": 20217,
+     "name": "Cổ Mộ Mật Thất 1",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 50,
+     "lvMax": 65,
+     "cost": 0,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20218,
+     "name": "Cổ Mộ Mật Thất 2",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 65,
+     "lvMax": 80,
+     "cost": 0,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20219,
+     "name": "Cổ Mộ Mật Thất 3",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 80,
+     "lvMax": 100,
+     "cost": 200000,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20220,
+     "name": "Cổ Mộ Mật Thất 4",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 100,
+     "lvMax": 120,
+     "cost": 5000000,
+     "open": true
+    },
+    {
+     "func": 39,
+     "sceneId": 20212,
+     "name": "Viên Nguyệt",
+     "des": "",
+     "lvMin": 0,
+     "lvMax": 0,
+     "cost": 0,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20221,
+     "name": "Cổ Mộ Mật Thất 5",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Mỗi lần vào tốn 1 Vé Cổ Mộ Mật Thất (bán ở Thương Thành). 20:30 hằng ngày 【BOSS】 Bạch Long xuất hiện, đánh bại sẽ nhận được nhiều vật phẩm quý hiếm",
+     "lvMin": 120,
+     "lvMax": 140,
+     "cost": 0,
+     "open": true
+    }
+   ],
+   "scene": 20002
+  },
+  {
+   "npcId": 1657,
+   "bigIcon": 2096,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1672,
+   "bigIcon": 3536,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1673,
+   "bigIcon": 2080,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 501,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1680,
+   "bigIcon": 2108,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    },
+    {
+     "id": 22,
+     "name": "Vào map công thành chiến: Tàng Long Đàm",
+     "kind": 0
+    },
+    {
+     "id": 29,
+     "name": "Chuyển đến: Luận Kiếm Đài liên server",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1681,
+   "bigIcon": 2943,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 56,
+     "name": "Nhiệm vụ Thích Khách",
+     "kind": 0
+    },
+    {
+     "id": 57,
+     "name": "Tiền Trang Ngầm",
+     "kind": 0
+    }
+   ],
+   "tasks": [
+    {
+     "id": 20001,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1689,
+   "bigIcon": 2953,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 42,
+     "name": "Quy tắc và quy trình đại hội tỷ võ",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1690,
+   "bigIcon": 2958,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1708,
+   "bigIcon": 2115,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 5,
+     "name": "Ghép",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1709,
+   "bigIcon": 2947,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 6,
+     "name": "Thăng cấp cường hóa và tái tạo thuộc tính",
+     "kind": 0
+    },
+    {
+     "id": 23,
+     "name": "Tinh luyện thuộc tính và khắc chiến văn",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1724,
+   "bigIcon": 2083,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 3001,
+     "state": 0
+    },
+    {
+     "id": 3002,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1725,
+   "bigIcon": 2100,
+   "shopType": 6,
+   "funcs": [
+    {
+     "id": 31,
+     "name": "Cửa Hàng DV Thành Chiến",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1726,
+   "bigIcon": 2090,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1727,
+   "bigIcon": 3517,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 1002,
+     "name": "Thời hạn đổi thưởng",
+     "kind": 0
+    }
+   ],
+   "tasks": [
+    {
+     "id": 601,
+     "state": 1
+    }
+   ],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1731,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 19,
+     "name": "Kỹ thuật đá quý",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1732,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 8,
+     "name": "Thủ Khố",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1739,
+   "bigIcon": 2085,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1773,
+   "bigIcon": 2110,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 35,
+     "name": "Trao đổi Tứ Thánh Thú",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1987,
+   "bigIcon": 16574,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 1007,
+     "name": "Đổi tên nhân vật",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 9997,
+   "bigIcon": 3776,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 18,
+     "name": "Trò Quả Thông",
+     "kind": 0
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20002
+  },
+  {
+   "npcId": 1170,
+   "bigIcon": 2110,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1523,
+   "bigIcon": 2094,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1000,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1524,
+   "bigIcon": 2085,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1525,
+   "bigIcon": 2947,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1534,
+   "bigIcon": 2117,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1782,
+   "bigIcon": 2098,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20003
+  },
+  {
+   "npcId": 1180,
+   "bigIcon": 2089,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1190,
+   "bigIcon": 2116,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1200,
+   "bigIcon": 2070,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1210,
+   "bigIcon": 2097,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1220,
+   "bigIcon": 2102,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1526,
+   "bigIcon": 2959,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1005,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1527,
+   "bigIcon": 2096,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1528,
+   "bigIcon": 2118,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1529,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1010,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1685,
+   "bigIcon": 3536,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20004
+  },
+  {
+   "npcId": 1240,
+   "bigIcon": 2120,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20021
+  },
+  {
+   "npcId": 1230,
+   "bigIcon": 2065,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20022
+  },
+  {
+   "npcId": 1250,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20023
+  },
+  {
+   "npcId": 1255,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1260,
+   "bigIcon": 2119,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1270,
+   "bigIcon": 2076,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1280,
+   "bigIcon": 2073,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1300,
+   "bigIcon": 2069,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1016,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1310,
+   "bigIcon": 2074,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1530,
+   "bigIcon": 2103,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1013,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1531,
+   "bigIcon": 2103,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1686,
+   "bigIcon": 2955,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1784,
+   "bigIcon": 2116,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20005
+  },
+  {
+   "npcId": 1290,
+   "bigIcon": 2068,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20019
+  },
+  {
+   "npcId": 1533,
+   "bigIcon": 2824,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20019
+  },
+  {
+   "npcId": 1683,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20019
+  },
+  {
+   "npcId": 1320,
+   "bigIcon": 2103,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 9800,
+     "state": 0
+    },
+    {
+     "id": 1025,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20007
+  },
+  {
+   "npcId": 1687,
+   "bigIcon": 2959,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20007
+  },
+  {
+   "npcId": 1710,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1026,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20007
+  },
+  {
+   "npcId": 1785,
+   "bigIcon": 2069,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20007
+  },
+  {
+   "npcId": 1340,
+   "bigIcon": 2109,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20008
+  },
+  {
+   "npcId": 1150,
+   "bigIcon": 2113,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20020
+  },
+  {
+   "npcId": 1155,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20020
+  },
+  {
+   "npcId": 1635,
+   "bigIcon": 2824,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20028
+  },
+  {
+   "npcId": 1682,
+   "bigIcon": 3522,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20028
+  },
+  {
+   "npcId": 1734,
+   "bigIcon": 4736,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20028
+  },
+  {
+   "npcId": 1735,
+   "bigIcon": 4736,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20028
+  },
+  {
+   "npcId": 1736,
+   "bigIcon": 4737,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20028
+  },
+  {
+   "npcId": 1737,
+   "bigIcon": 4737,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20028
+  },
+  {
+   "npcId": 1372,
+   "bigIcon": 2112,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20024
+  },
+  {
+   "npcId": 1373,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20024
+  },
+  {
+   "npcId": 1370,
+   "bigIcon": 2121,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20016
+  },
+  {
+   "npcId": 1371,
+   "bigIcon": 2110,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20017
+  },
+  {
+   "npcId": 1674,
+   "bigIcon": 2089,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1017,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20006
+  },
+  {
+   "npcId": 1675,
+   "bigIcon": 2089,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20006
+  },
+  {
+   "npcId": 1676,
+   "bigIcon": 2952,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20006
+  },
+  {
+   "npcId": 1677,
+   "bigIcon": 2065,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20006
+  },
+  {
+   "npcId": 1678,
+   "bigIcon": 2959,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20006
+  },
+  {
+   "npcId": 1788,
+   "bigIcon": 2095,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20006
+  },
+  {
+   "npcId": 1787,
+   "bigIcon": 2102,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20009
+  },
+  {
+   "npcId": 1350,
+   "bigIcon": 2099,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1355,
+   "bigIcon": 2107,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1360,
+   "bigIcon": 2108,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1679,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1700,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1701,
+   "bigIcon": 2946,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1030,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1702,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1703,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1705,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1706,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1707,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1789,
+   "bigIcon": 2105,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20010
+  },
+  {
+   "npcId": 1380,
+   "bigIcon": 2094,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1385,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1390,
+   "bigIcon": 2088,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1646,
+   "bigIcon": 2078,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1688,
+   "bigIcon": 3536,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1715,
+   "bigIcon": 2960,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1716,
+   "bigIcon": 2952,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1717,
+   "bigIcon": 2953,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [
+    {
+     "id": 1038,
+     "state": 0
+    }
+   ],
+   "trans": [],
+   "scene": 20011
+  },
+  {
+   "npcId": 1010,
+   "bigIcon": 2115,
+   "shopType": 1,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1020,
+   "bigIcon": 2079,
+   "shopType": 2,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1030,
+   "bigIcon": 2106,
+   "shopType": 4,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1040,
+   "bigIcon": 2085,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1050,
+   "bigIcon": 2118,
+   "shopType": 3,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1060,
+   "bigIcon": 2098,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1070,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1075,
+   "bigIcon": 2955,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20001
+  },
+  {
+   "npcId": 1077,
+   "bigIcon": 2100,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20029
+  },
+  {
+   "npcId": 1723,
+   "bigIcon": 3356,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "tasks": [],
+   "trans": [],
+   "scene": 20030
+  },
+  {
+   "npcId": 1395,
+   "bigIcon": 2824,
+   "shopType": 0,
+   "funcs": [],
+   "tasks": [],
+   "trans": [],
+   "scene": 20012
+  }
+ ]
+}

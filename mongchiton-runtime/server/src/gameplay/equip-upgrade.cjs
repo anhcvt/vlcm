@@ -52,7 +52,9 @@ const clampInt = (n, lo, hi) => Math.max(lo, Math.min(hi, Math.floor(Number(n) |
 const cum = (arr, n) => { let s = 0; for (let i = 0; i < n && i < arr.length; i++) s += arr[i] || 0; return s; };
 // Enhancement level is encoded as an array of that many 1-bytes (LOCAL, see the data file comment):
 // a client that counts stars and one that sums their values both read the same level.
-const starLevel = (it) => (Array.isArray(it?.stars) ? it.stars.length : 0);
+// Current enhancement level = lit stars only (client At(): counts entries > 0; chunk-JDZN5XQZ). star11
+// is a separate flag added to the COMBAT star count, not to this (the strengthen flow tracks level here).
+const starLevel = (it) => (Array.isArray(it?.stars) ? it.stars.filter((s) => s > 0).length : 0);
 const setStarLevel = (it, level) => { if (level > 0) it.stars = Array(level).fill(1); else delete it.stars; };
 const gradeOf = (d) => d?.limitGrade || d?.grade || 1;
 
@@ -88,9 +90,19 @@ function starBonus(d, level) {
   else if (d.position >= 3 && d.position <= 6) out.def = cum(s.defInc, level);
   return out;
 }
-function innateBonus(level) {
+// Thiên sinh: the client ($t, chunk-JDZN5XQZ) adds ceil(base x innateLevel / 100) to EVERY base stat,
+// exactly like Cường hóa scales by 0.291. Fall back to the LOCAL crit/dodge/hp curves only for a
+// definition with no captured base stats (so an uncaptured item still gains something).
+function innateBonus(d, level) {
+  const out = { atk: 0, def: 0, crit: 0, dodge: 0, hp: 0, mp: 0, pp: 0 };
+  if (level <= 0) return out;
+  if (hasBase(d)) {
+    for (const [k, stat] of BASE_KEYS) if ((d[k] || 0) > 0) out[stat] = Math.ceil((d[k] * level) / 100);
+    return out;
+  }
   const n = cfg.innate;
-  return { crit: cum(n.critInc, level), dodge: cum(n.dodgeInc, level), hp: cum(n.hpInc, level) };
+  (out.crit = cum(n.critInc, level)), (out.dodge = cum(n.dodgeInc, level)), (out.hp = cum(n.hpInc, level));
+  return out;
 }
 function ascendBonus(level) {
   const a = cfg.ascend;
@@ -103,12 +115,12 @@ function bonuses(role) {
     if (it.slot >= 100) continue; // worn gear only
     const d = defsById.get(it.id);
     if (!d || d.kind !== 2) continue;
-    const lv = Math.min(starLevel(it), cfg.strengthen.maxLevel);
+    const lv = Math.min(starLevel(it), cfg.strengthen.maxLevel) + (it.star11 ? 1 : 0);
     if (lv > 0) { const g = starBonus(d, lv); for (const k of Object.keys(g)) out[k] += g[k]; }
     for (const o of it.opts || []) add(o.type, o.val);
     for (const g of it.gems || []) add(g.type, g.val);
     const inn = Math.min(it.innate || 0, cfg.innate.maxLevel);
-    if (inn > 0) { const g = innateBonus(inn); out.crit += g.crit; out.dodge += g.dodge; out.hp += g.hp; }
+    if (inn > 0) { const g = innateBonus(d, inn); for (const k of Object.keys(g)) out[k] += g[k]; }
     const asc = Math.min(it.ascend || 0, cfg.ascend.maxLevel);
     if (asc > 0) { const g = ascendBonus(asc); out.atk += g.atk; out.def += g.def; out.hp += g.hp; }
   }

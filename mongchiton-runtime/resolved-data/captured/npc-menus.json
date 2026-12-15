@@ -1,0 +1,1727 @@
+{
+ "_comment": "Captured LIVE from production build 0d9fd47ae15f: g.interact(entity) walk-to-NPC + C300 Talk -> S320 Menu, across 31 overworld scenes (routing explorer). funcs kind0=panel, kind1=shop, kind2=transfer; tasks=quest ids+state; trans=dungeon/teleport rows. See docs/NPC-FUNCTIONS.md.",
+ "build": "0d9fd47ae15f",
+ "updatedAt": "2026-12-15",
+ "scenesVisited": [
+  20003,
+  20004,
+  20021,
+  20022,
+  20023,
+  20005,
+  20019,
+  20007,
+  20008,
+  20163,
+  20165,
+  20164,
+  20166,
+  20020,
+  20160,
+  20002,
+  20028,
+  20027,
+  20024,
+  20016,
+  20017,
+  20006,
+  20009,
+  20172,
+  20173,
+  20010,
+  20011,
+  20001,
+  20029,
+  20030,
+  20012
+ ],
+ "menus": {
+  "1010": {
+   "scene": 20001,
+   "bigIcon": 2115,
+   "shopType": 1,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1020": {
+   "scene": 20001,
+   "bigIcon": 2079,
+   "shopType": 2,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1030": {
+   "scene": 20001,
+   "bigIcon": 2106,
+   "shopType": 4,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1040": {
+   "scene": 20001,
+   "bigIcon": 2085,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1050": {
+   "scene": 20001,
+   "bigIcon": 2118,
+   "shopType": 3,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1060": {
+   "scene": 20001,
+   "bigIcon": 2098,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1070": {
+   "scene": 20001,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1075": {
+   "scene": 20001,
+   "bigIcon": 2955,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1077": {
+   "scene": 20029,
+   "bigIcon": 2100,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1080": {
+   "scene": 20002,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 8,
+     "name": "Thủ Khố",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1090": {
+   "scene": 20002,
+   "bigIcon": 2081,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1100": {
+   "scene": 20002,
+   "bigIcon": 2075,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1110": {
+   "scene": 20002,
+   "bigIcon": 2092,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1120": {
+   "scene": 20002,
+   "bigIcon": 2072,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 20,
+     "name": "Xá Lợi Phù",
+     "kind": 0
+    },
+    {
+     "id": 21,
+     "name": "Chế tạo [Thần Long Phù]",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1130": {
+   "scene": 20003,
+   "bigIcon": 2104,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1140": {
+   "scene": 20003,
+   "bigIcon": 2095,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1150": {
+   "scene": 20020,
+   "bigIcon": 2113,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1155": {
+   "scene": 20020,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1160": {
+   "scene": 20003,
+   "bigIcon": 2111,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1170": {
+   "scene": 20003,
+   "bigIcon": 2110,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1180": {
+   "scene": 20004,
+   "bigIcon": 2089,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1190": {
+   "scene": 20004,
+   "bigIcon": 2116,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1200": {
+   "scene": 20004,
+   "bigIcon": 2070,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1210": {
+   "scene": 20004,
+   "bigIcon": 2097,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1220": {
+   "scene": 20004,
+   "bigIcon": 2102,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1230": {
+   "scene": 20022,
+   "bigIcon": 2065,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1240": {
+   "scene": 20021,
+   "bigIcon": 2120,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1250": {
+   "scene": 20023,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1255": {
+   "scene": 20005,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1260": {
+   "scene": 20005,
+   "bigIcon": 2119,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1270": {
+   "scene": 20005,
+   "bigIcon": 2076,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1280": {
+   "scene": 20005,
+   "bigIcon": 2073,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1290": {
+   "scene": 20019,
+   "bigIcon": 2068,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1300": {
+   "scene": 20005,
+   "bigIcon": 2069,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1016,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1310": {
+   "scene": 20005,
+   "bigIcon": 2074,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1320": {
+   "scene": 20007,
+   "bigIcon": 2103,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 9800,
+     "state": 0
+    },
+    {
+     "id": 1025,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1340": {
+   "scene": 20008,
+   "bigIcon": 2109,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1350": {
+   "scene": 20010,
+   "bigIcon": 2099,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1355": {
+   "scene": 20010,
+   "bigIcon": 2107,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1360": {
+   "scene": 20010,
+   "bigIcon": 2108,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1370": {
+   "scene": 20016,
+   "bigIcon": 2121,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1371": {
+   "scene": 20017,
+   "bigIcon": 2110,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1372": {
+   "scene": 20024,
+   "bigIcon": 2112,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1373": {
+   "scene": 20024,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1380": {
+   "scene": 20011,
+   "bigIcon": 2094,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1385": {
+   "scene": 20011,
+   "bigIcon": 2091,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1390": {
+   "scene": 20011,
+   "bigIcon": 2088,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1395": {
+   "scene": 20012,
+   "bigIcon": 2824,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1523": {
+   "scene": 20003,
+   "bigIcon": 2094,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1000,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1524": {
+   "scene": 20003,
+   "bigIcon": 2085,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1525": {
+   "scene": 20003,
+   "bigIcon": 2947,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1526": {
+   "scene": 20004,
+   "bigIcon": 2959,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1005,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1527": {
+   "scene": 20004,
+   "bigIcon": 2096,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1528": {
+   "scene": 20004,
+   "bigIcon": 2118,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1529": {
+   "scene": 20004,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1010,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1530": {
+   "scene": 20005,
+   "bigIcon": 2103,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1013,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1531": {
+   "scene": 20005,
+   "bigIcon": 2103,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1533": {
+   "scene": 20019,
+   "bigIcon": 2824,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1534": {
+   "scene": 20003,
+   "bigIcon": 2117,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1635": {
+   "scene": 20028,
+   "bigIcon": 2824,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1638": {
+   "scene": 20002,
+   "bigIcon": 2960,
+   "shopType": 1,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1639": {
+   "scene": 20002,
+   "bigIcon": 2090,
+   "shopType": 4,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1640": {
+   "scene": 20002,
+   "bigIcon": 3517,
+   "shopType": 3,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1641": {
+   "scene": 20002,
+   "bigIcon": 2085,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 17,
+     "name": "Thu thập đồ cổ",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1642": {
+   "scene": 20002,
+   "bigIcon": 2085,
+   "shopType": 2,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1643": {
+   "scene": 20002,
+   "bigIcon": 2947,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1646": {
+   "scene": 20011,
+   "bigIcon": 2078,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1647": {
+   "scene": 20002,
+   "bigIcon": 2106,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 505,
+     "state": 0
+    },
+    {
+     "id": 506,
+     "state": 0
+    },
+    {
+     "id": 507,
+     "state": 0
+    },
+    {
+     "id": 603,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1648": {
+   "scene": 20002,
+   "bigIcon": 2079,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1649": {
+   "scene": 20002,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1650": {
+   "scene": 20002,
+   "bigIcon": 2090,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 2001,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1651": {
+   "scene": 20002,
+   "bigIcon": 2080,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 502,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1652": {
+   "scene": 20002,
+   "bigIcon": 3516,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1653": {
+   "scene": 20002,
+   "bigIcon": 3516,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1654": {
+   "scene": 20002,
+   "bigIcon": 3516,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1655": {
+   "scene": 20002,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 15,
+     "name": "Tẩy điểm",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1656": {
+   "scene": 20002,
+   "bigIcon": 2105,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 16,
+     "name": "Phó bản",
+     "kind": 0
+    },
+    {
+     "id": 37,
+     "name": "Cổ Mộ Mật Thất",
+     "kind": 2
+    },
+    {
+     "id": 39,
+     "name": "Viên Nguyệt",
+     "kind": 2
+    }
+   ],
+   "trans": [
+    {
+     "func": 37,
+     "sceneId": 20217,
+     "name": "Cổ Mộ Mật Thất 1",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 50,
+     "lvMax": 65,
+     "cost": 0,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20218,
+     "name": "Cổ Mộ Mật Thất 2",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 65,
+     "lvMax": 80,
+     "cost": 0,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20219,
+     "name": "Cổ Mộ Mật Thất 3",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 80,
+     "lvMax": 100,
+     "cost": 200000,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20220,
+     "name": "Cổ Mộ Mật Thất 4",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Nhân sĩ tu luyện trong này, cấp độ sẽ lên rất nhanh, thêm vào đó còn 【BOSS】 Từ Đại Thần Thú. Đánh bại Thần Thú sẽ nhận được",
+     "lvMin": 100,
+     "lvMax": 120,
+     "cost": 5000000,
+     "open": true
+    },
+    {
+     "func": 39,
+     "sceneId": 20212,
+     "name": "Viên Nguyệt",
+     "des": "",
+     "lvMin": 0,
+     "lvMax": 0,
+     "cost": 0,
+     "open": true
+    },
+    {
+     "func": 37,
+     "sceneId": 20221,
+     "name": "Cổ Mộ Mật Thất 5",
+     "des": "Kinh nghiệm trong mật thất rất cao vì vậy không có trạng thái Hòa Bình. Mỗi lần vào tốn 1 Vé Cổ Mộ Mật Thất (bán ở Thương Thành). 20:30 hằng ngày 【BOSS】 Bạch Long xuất hiện, đánh bại sẽ nhận được nhiều vật phẩm quý hiếm",
+     "lvMin": 120,
+     "lvMax": 140,
+     "cost": 0,
+     "open": true
+    }
+   ],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1657": {
+   "scene": 20002,
+   "bigIcon": 2096,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1672": {
+   "scene": 20002,
+   "bigIcon": 3536,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1673": {
+   "scene": 20002,
+   "bigIcon": 2080,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 501,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1674": {
+   "scene": 20006,
+   "bigIcon": 2089,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1017,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1675": {
+   "scene": 20006,
+   "bigIcon": 2089,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1676": {
+   "scene": 20006,
+   "bigIcon": 2952,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1677": {
+   "scene": 20006,
+   "bigIcon": 2065,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1678": {
+   "scene": 20006,
+   "bigIcon": 2959,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1679": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1680": {
+   "scene": 20002,
+   "bigIcon": 2108,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    },
+    {
+     "id": 22,
+     "name": "Vào map công thành chiến: Tàng Long Đàm",
+     "kind": 0
+    },
+    {
+     "id": 29,
+     "name": "Chuyển đến: Luận Kiếm Đài liên server",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1681": {
+   "scene": 20002,
+   "bigIcon": 2943,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 56,
+     "name": "Nhiệm vụ Thích Khách",
+     "kind": 0
+    },
+    {
+     "id": 57,
+     "name": "Tiền Trang Ngầm",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 20001,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1682": {
+   "scene": 20028,
+   "bigIcon": 3522,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1683": {
+   "scene": 20019,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1685": {
+   "scene": 20004,
+   "bigIcon": 3536,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1686": {
+   "scene": 20005,
+   "bigIcon": 2955,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1687": {
+   "scene": 20007,
+   "bigIcon": 2959,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1688": {
+   "scene": 20011,
+   "bigIcon": 3536,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1689": {
+   "scene": 20002,
+   "bigIcon": 2953,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 42,
+     "name": "Quy tắc và quy trình đại hội tỷ võ",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1690": {
+   "scene": 20002,
+   "bigIcon": 2958,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1700": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1701": {
+   "scene": 20010,
+   "bigIcon": 2946,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1030,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1702": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1703": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1705": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1706": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1707": {
+   "scene": 20010,
+   "bigIcon": 2945,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1708": {
+   "scene": 20002,
+   "bigIcon": 2115,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 5,
+     "name": "Ghép",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1709": {
+   "scene": 20002,
+   "bigIcon": 2947,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 6,
+     "name": "Thăng cấp cường hóa và tái tạo thuộc tính",
+     "kind": 0
+    },
+    {
+     "id": 23,
+     "name": "Tinh luyện thuộc tính và khắc chiến văn",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1710": {
+   "scene": 20007,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1026,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1715": {
+   "scene": 20011,
+   "bigIcon": 2960,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1716": {
+   "scene": 20011,
+   "bigIcon": 2952,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1717": {
+   "scene": 20011,
+   "bigIcon": 2953,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 1038,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1723": {
+   "scene": 20030,
+   "bigIcon": 3356,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1724": {
+   "scene": 20002,
+   "bigIcon": 2083,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 3001,
+     "state": 0
+    },
+    {
+     "id": 3002,
+     "state": 0
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1725": {
+   "scene": 20002,
+   "bigIcon": 2100,
+   "shopType": 6,
+   "funcs": [
+    {
+     "id": 31,
+     "name": "Cửa Hàng DV Thành Chiến",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1726": {
+   "scene": 20002,
+   "bigIcon": 2090,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1727": {
+   "scene": 20002,
+   "bigIcon": 3517,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 1002,
+     "name": "Thời hạn đổi thưởng",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [
+    {
+     "id": 601,
+     "state": 1
+    }
+   ],
+   "face": false,
+   "shopNeed": false
+  },
+  "1731": {
+   "scene": 20002,
+   "bigIcon": 2106,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 19,
+     "name": "Kỹ thuật đá quý",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1732": {
+   "scene": 20002,
+   "bigIcon": 2064,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 8,
+     "name": "Thủ Khố",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1734": {
+   "scene": 20028,
+   "bigIcon": 4736,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1735": {
+   "scene": 20028,
+   "bigIcon": 4736,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1736": {
+   "scene": 20028,
+   "bigIcon": 4737,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1737": {
+   "scene": 20028,
+   "bigIcon": 4737,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1739": {
+   "scene": 20002,
+   "bigIcon": 2085,
+   "shopType": 5,
+   "funcs": [
+    {
+     "id": 2,
+     "name": "Giao dịch",
+     "kind": 1
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1773": {
+   "scene": 20002,
+   "bigIcon": 2110,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 35,
+     "name": "Trao đổi Tứ Thánh Thú",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1782": {
+   "scene": 20003,
+   "bigIcon": 2098,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1784": {
+   "scene": 20005,
+   "bigIcon": 2116,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1785": {
+   "scene": 20007,
+   "bigIcon": 2069,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1787": {
+   "scene": 20009,
+   "bigIcon": 2102,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1788": {
+   "scene": 20006,
+   "bigIcon": 2095,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1789": {
+   "scene": 20010,
+   "bigIcon": 2105,
+   "shopType": 0,
+   "funcs": [],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "1987": {
+   "scene": 20002,
+   "bigIcon": 16574,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 1007,
+     "name": "Đổi tên nhân vật",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  },
+  "9997": {
+   "scene": 20002,
+   "bigIcon": 3776,
+   "shopType": 0,
+   "funcs": [
+    {
+     "id": 18,
+     "name": "Trò Quả Thông",
+     "kind": 0
+    }
+   ],
+   "trans": [],
+   "tasks": [],
+   "face": false,
+   "shopNeed": false
+  }
+ }
+}

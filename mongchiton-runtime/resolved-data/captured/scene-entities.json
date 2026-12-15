@@ -1,0 +1,2422 @@
+{
+  "sceneId": 20001,
+  "capturedAt": "2026-12-11T12:30:46.493Z",
+  "entities": [
+    {
+      "id": 3221226472,
+      "kind": 2,
+      "cfgId": 1000,
+      "name": "Khúc Linh Lung",
+      "title": "",
+      "talk": "Có thể giúp được gì cho {Thiếu hiệp/Cô nương}?",
+      "tx": 85,
+      "ty": 92,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid10042",
+      "speed": 160
+    },
+    {
+      "id": 3221226482,
+      "kind": 2,
+      "cfgId": 1010,
+      "name": "Khúc Liên Thành",
+      "title": "Thợ Rèn",
+      "talk": "Thiếu hiệp muốn mua vũ khí ư?",
+      "tx": 45,
+      "ty": 96,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid144",
+      "speed": 160
+    },
+    {
+      "id": 3221226492,
+      "kind": 2,
+      "cfgId": 1020,
+      "name": "Ngô Mãn Nguyệt",
+      "title": "Gấm Vóc",
+      "talk": "Thiếu hiệp có muốn mua bộ trang phục để chuẩn bị phiêu bạt giang hồ?",
+      "tx": 29,
+      "ty": 72,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 7,
+      "model": "mid135",
+      "speed": 160
+    },
+    {
+      "id": 3221226502,
+      "kind": 2,
+      "cfgId": 1030,
+      "name": "Lưu Thủ Nghĩa",
+      "title": "Thuốc",
+      "talk": "Tiệm của ta chuyên bán những loại thuốc điều trị vết thương, cầm máu và giải độc.",
+      "tx": 65,
+      "ty": 57,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid143",
+      "speed": 160
+    },
+    {
+      "id": 3221226512,
+      "kind": 2,
+      "cfgId": 1040,
+      "name": "Tạ Đỉnh Thiên",
+      "title": "Tạp Hóa",
+      "talk": "Thiếu Hiệp muốn mua gì? Giá phải chăng, lựa chọn tùy thích.",
+      "tx": 153,
+      "ty": 67,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid138",
+      "speed": 160
+    },
+    {
+      "id": 3221226522,
+      "kind": 2,
+      "cfgId": 1050,
+      "name": "Ôn Như Ngọc",
+      "title": "Trang Sức",
+      "talk": "Quan khách hãy mua món trang sức tặng cho người tình.",
+      "tx": 149,
+      "ty": 106,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid145",
+      "speed": 160
+    },
+    {
+      "id": 3221226532,
+      "kind": 2,
+      "cfgId": 1060,
+      "name": "Ôn Song Song ",
+      "title": "",
+      "talk": "Ha ha, ngươi cũng đến thác nước này chơi sao?",
+      "tx": 125,
+      "ty": 134,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid142",
+      "speed": 160
+    },
+    {
+      "id": 3221226542,
+      "kind": 2,
+      "cfgId": 1070,
+      "name": "Lý Thiện Tài",
+      "title": "Trưởng Thôn",
+      "talk": "Thiếu hiệp đã quen với cuộc sống trong thôn chưa?",
+      "tx": 124,
+      "ty": 96,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid143",
+      "speed": 160
+    },
+    {
+      "id": 3221226547,
+      "kind": 2,
+      "cfgId": 1075,
+      "name": "Thạch Đầu",
+      "title": "",
+      "talk": "Lúc chiến loạn, da thú cũng không được tốt như trước kia.",
+      "tx": 100,
+      "ty": 26,
+      "level": 1,
+      "hp": 1,
+      "maxHp": 1,
+      "sex": 0,
+      "dir": 7,
+      "model": "mid333",
+      "speed": 160
+    },
+    {
+      "id": 12020288,
+      "kind": 1,
+      "cfgId": 0,
+      "name": "[12]Army24",
+      "title": "",
+      "talk": "",
+      "tx": 124,
+      "ty": 99,
+      "level": 12,
+      "hp": 407,
+      "maxHp": 407,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid158",
+      "speed": 167
+    },
+    {
+      "id": 1073756974,
+      "kind": 3,
+      "cfgId": 5001,
+      "name": "Chuột",
+      "title": "",
+      "talk": "",
+      "tx": 102,
+      "ty": 155,
+      "level": 5,
+      "hp": 10,
+      "maxHp": 10,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid10043",
+      "speed": 250
+    },
+    {
+      "id": 1073756853,
+      "kind": 3,
+      "cfgId": 5001,
+      "name": "Chuột",
+      "title": "",
+      "talk": "",
+      "tx": 88,
+      "ty": 135,
+      "level": 5,
+      "hp": 2,
+      "maxHp": 10,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid10043",
+      "speed": 250
+    },
+    {
+      "id": 1073756966,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 79,
+      "ty": 133,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756965,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 86,
+      "ty": 131,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756847,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 89,
+      "ty": 131,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756962,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 91,
+      "ty": 125,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756846,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 87,
+      "ty": 137,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756845,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 94,
+      "ty": 142,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756961,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 94,
+      "ty": 131,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756848,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 85,
+      "ty": 150,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756844,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 94,
+      "ty": 146,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756967,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 85,
+      "ty": 152,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756849,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 81,
+      "ty": 144,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756963,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 88,
+      "ty": 154,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756968,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 87,
+      "ty": 147,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756964,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 90,
+      "ty": 143,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756950,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 93,
+      "ty": 127,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756843,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 97,
+      "ty": 127,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 11131522,
+      "kind": 1,
+      "cfgId": 0,
+      "name": "[11]SolomElite11",
+      "title": "",
+      "talk": "",
+      "tx": 108,
+      "ty": 93,
+      "level": 8,
+      "hp": 306,
+      "maxHp": 306,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid158",
+      "speed": 160
+    },
+    {
+      "id": 1073756949,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 107,
+      "ty": 135,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756833,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 115,
+      "ty": 125,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756834,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 113,
+      "ty": 142,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756829,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 106,
+      "ty": 133,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756825,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 113,
+      "ty": 140,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756830,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 102,
+      "ty": 132,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756948,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 102,
+      "ty": 130,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756827,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 110,
+      "ty": 133,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756831,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 101,
+      "ty": 124,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756952,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 110,
+      "ty": 124,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 3,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756941,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 105,
+      "ty": 140,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756823,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 100,
+      "ty": 137,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756945,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 113,
+      "ty": 132,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756824,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 106,
+      "ty": 143,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756828,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 111,
+      "ty": 128,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756832,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 106,
+      "ty": 129,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756942,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 107,
+      "ty": 137,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756947,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 117,
+      "ty": 132,
+      "level": 6,
+      "hp": 81,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756826,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 110,
+      "ty": 137,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756842,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 98,
+      "ty": 136,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756946,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 114,
+      "ty": 134,
+      "level": 6,
+      "hp": 343,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756951,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 101,
+      "ty": 121,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756822,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 93,
+      "ty": 134,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756957,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 96,
+      "ty": 156,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756839,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 105,
+      "ty": 151,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756954,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 116,
+      "ty": 151,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756959,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 97,
+      "ty": 152,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 1,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756838,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 97,
+      "ty": 150,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 3,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756836,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 114,
+      "ty": 153,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756837,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 108,
+      "ty": 155,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756956,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 108,
+      "ty": 151,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756944,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 113,
+      "ty": 146,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756840,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 103,
+      "ty": 149,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756969,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 97,
+      "ty": 146,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756835,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 113,
+      "ty": 148,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756958,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 102,
+      "ty": 144,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 2,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756841,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 99,
+      "ty": 147,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756955,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 120,
+      "ty": 149,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 6,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756960,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 99,
+      "ty": 141,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 5,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756943,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 107,
+      "ty": 146,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 0,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756850,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 98,
+      "ty": 156,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 7,
+      "model": "mid255",
+      "speed": 164
+    },
+    {
+      "id": 1073756953,
+      "kind": 3,
+      "cfgId": 1030,
+      "name": "Hươu",
+      "title": "",
+      "talk": "",
+      "tx": 121,
+      "ty": 135,
+      "level": 6,
+      "hp": 500,
+      "maxHp": 500,
+      "sex": 0,
+      "dir": 4,
+      "model": "mid255",
+      "speed": 164
+    }
+  ],
+  "mobTalks": [
+    {
+      "cfgId": 1000,
+      "texts": [
+        "Gặm đứt cây dâu này là ta có thể thưởng thức món nhộng tằm.",
+        " Cáo đỏ còn bị ta đuổi lẽ nào ta sợ ngươi?",
+        " Ngươi thử qua song tu chưa? Ngồi xuống sẽ nhìn thấy phím song tu.",
+        " Nhấp phím khoảng trắng để nhặt vật phẩm.",
+        " Nhấp phím X ngồi hồi phục sinh lực/nội lực"
+      ]
+    },
+    {
+      "cfgId": 1010,
+      "texts": [
+        "Nhấp phím X ngồi hồi phục sinh lực/nội lực/thể lực, còn có thể nhận kinh nghiệm và chân khí.",
+        " Xem nanh vuốt của ta có đáng sợ không.",
+        " Ta mà sợ tên tiểu nhân vô tri như ngươi ư?",
+        " Nhấp phím khoảng trắng để nhặt vật phẩm.",
+        " Ngươi thử song tu chưa? Ngồi xuống "
+      ]
+    },
+    {
+      "cfgId": 1020,
+      "texts": [
+        "Nhấp phím X ngồi hồi phục sinh lực/nội lực/thể lực, còn có thể nhận kinh nghiệm và chân khí.",
+        " Ha ha, cướp thêm vài vụ nữa thì hôm nay ta đã kiếm được kha khá.",
+        " Đường này do ta mở, cây kia do ta trồng, muốn qua thì phải giao lộ phí.",
+        " Nhấp phím khoảng trắng"
+      ]
+    },
+    {
+      "cfgId": 1030,
+      "texts": [
+        "Ngươi thử song tu chưa? Ngồi xuống sẽ thấy phím song tu.",
+        " Bọn hươu bị ta đánh tan tác lẽ nào người cũng muốn?",
+        " Ngươi tưởng trên đầu ta là nhánh cây sao? Dám chạm vào không?",
+        " Nhấp phím X ngồi hồi phục sinh lực/nội lực/thể lực, còn có thể nhận kinh nghiệm v"
+      ]
+    },
+    {
+      "cfgId": 1040,
+      "texts": [
+        "Các huynh đệ đánh được vào làng thì ta sẽ thưởng khoai tây.",
+        " Hãy đến đây nhận một nhát đao của ta đi, xem mạng ai lớn.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1050,
+      "texts": [
+        "Cướp...., muốn sống hay chết.",
+        " Còn nhìn nữa ta sẽ cho ngươi một nhát.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1060,
+      "texts": [
+        "Nghe nói bọn sơn tặc sắp đánh vào làng, mọi người cũng nên góp sức!",
+        " Ta mài gươm để phục kẻ qua đường.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1070,
+      "texts": [
+        "Đứng lại, ngươi có phải mật thám của man tử không?",
+        " Trông ngươi cường tráng hơn ta, chắc chắn là trinh thám quân Tống.",
+        " Kẻ nào? Cả gan dám chặn đường quan gia.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1080,
+      "texts": [
+        "Lẽ nào người cùng phe với cáo trắng, đến đây để uy hiếp chúng ta?.",
+        " Tức nước vỡ bờ đấy.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1081,
+      "texts": [
+        "Đừng tưởng là đánh bại được mấy tên lưu khấu thì có thể xem thường tinh anh.",
+        " Bọn ta là lưu khấu tinh anh.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1082,
+      "texts": [
+        "Chớ xem thường bổn vương, ta sẽ cho ngươi nếm mùi đau khổ.",
+        " Bọn man tử ở bên trong, e rằng không có mấy kẻ là anh hùng chân chính.",
+        " Ngươi muốn ta tiễn ngươi đến tây thiên? Vậy ta không khách sáo.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1090,
+      "texts": [
+        "Chữ \"tín\" đối với ta vô nghĩa, ta chỉ biết chữ \"tử\" thôi.",
+        " Đến đây rồi thì ngươi đừng hòng trở về doanh trại quân Tống.",
+        " Đừng tưởng ngươi có chút võ công thì xem thường bổn vương.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1100,
+      "texts": [
+        "Cả đời này ta hận nhất là Dương Quá, hai là Doãn Chí Bình",
+        " Tên Dương Quá này quả nhiên cùng với sư phụ của hắn thành thân, giới giang hồ không dễ bỏ qua việc trái với lẽ thường này",
+        " Cả đời này ta hận nhất là Dương Quá, hai là Doãn Chí Bình",
+        " Dương Quá nể t"
+      ]
+    },
+    {
+      "cfgId": 1101,
+      "texts": [
+        "Rõ ràng là chúng vô liêm sỉ, nhưng lại khiến ta không nói được gì."
+      ]
+    },
+    {
+      "cfgId": 1105,
+      "texts": [
+        "Đến đây nhận nhát đao của ta đi, xem đao ta cứng hay mạng ngươi lớn.",
+        " Ta chính là Liễu Vô Biến, ngươi làm gì được ta nào.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1110,
+      "texts": [
+        "Đúng lúc không có thịt ăn thì hắn gởi đến.",
+        " Hãy xem ta xử lý ngươi đây.",
+        " Ta sẽ cắn đứt cổ và uống sạch máu của ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1120,
+      "texts": [
+        "Vừa mới đuổi một tên què, lại có 1 tên khác đến.",
+        " Hãy xem ta ra tay đây.",
+        " Gặp phải ta còn không biết bỏ chạy.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1130,
+      "texts": [
+        "Lão già này xem ra còn có trợ thủ, nên mới đuổi nhanh thế.",
+        " Xin tha mạng, trả lại chùy này cho người, kẻ hèn mọn này chỉ mượn để chặt mấy cây hạnh đào.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1140,
+      "texts": [
+        "Ha ha, lại là 1 tên không biết chết là gì",
+        " Hôm nay ngươi sẽ chết dưới tay ta",
+        " Giao hết tiền cho ta may ra còn được sống",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1141,
+      "texts": [
+        "Dám nhìn chằm chằm vào ta à? Coi chừng ta móc mắt của ngươi đấy",
+        " Chưa thấy cô nương xinh đẹp như vậy bao giờ à?",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1150,
+      "texts": [
+        "Thật là ngứa mắt, muốn sống hay muốn chết?"
+      ]
+    },
+    {
+      "cfgId": 1160,
+      "texts": [
+        "Thời buổi loạn lạc, muốn làm hải tặc cũng khó!",
+        " Mấy tháng nay ngay cả một chiếc thuyền cũng không có.",
+        " Xem ra ngươi đến thật đúng lúc",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1170,
+      "texts": [
+        "Mấy ngày nay không thấy con mồi nào.",
+        " Hôm nay gặp bọn ta coi như ngươi xui rồi.",
+        " Ha ha, lát nữa sẽ đem ngươi làm mồi cho cá.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1180,
+      "texts": [
+        "Không biết đây là địa bàn của ai à.",
+        " Dám đến đây thì đừng nghĩ đến việc sống sót.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1190,
+      "texts": [
+        "Đưa tiền thì ta sẽ cho qua, có muốn động thủ không?",
+        " Thân thích nhà ta là người của quan phủ đấy.",
+        " Không biết điều thì đừng trách ta không khách sáo.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1191,
+      "texts": [
+        "Chờ ta ra tay thì ngươi có hối cũng không kịp."
+      ]
+    },
+    {
+      "cfgId": 1200,
+      "texts": [
+        "Cuối cùng ta cũng có cái để ăn.",
+        " Loài người thật đáng ghét, ta sẽ nuốt chửng ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1210,
+      "texts": [
+        "Cướp bóc trên đảo này xem ra có vẻ phát đạt.",
+        " Lại thêm 1 tên không biết chết là gì, còn xấu xí hơn cả ta.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1220,
+      "texts": [
+        "Gặp ta là ngươi xui rồi.",
+        " Không phải ta muốn giết ngươi mà người bạn này của ta không muốn cho ngươi sống.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1230,
+      "texts": [
+        "A món khoái khẩu của ta.",
+        " Chờ ta uống hết máu này, ta sẽ hút cả tủy của ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1231,
+      "texts": [
+        "Tên Dương Quá dám cướp muội muội của ta, hôm nay ta sẽ giết hắn cho hả giận",
+        " Tên này thật không biết phải trái, cha mẹ ta đều tốt với hắn, nhưng hắn lại hại người",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1240,
+      "texts": [
+        "Đứng yên cho ta ngồi lên.",
+        " Ngươi không ngon như mật ong lại không đẹp như ta.",
+        " Dám phá giấc ngủ của ta, ngươi không muốn sống nữa ư?",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1250,
+      "texts": [
+        "Đứng yên cho ta ngồi lên.",
+        " Ngươi nói xem, ta đẹp hay gấu xám đẹp?",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1260,
+      "texts": [
+        "Ta muốn ăn thịt ngươi, ngay cả xương cũng không chừa.",
+        " Loài người đáng ghét",
+        " Ta muốn cắn đứt đầu ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1270,
+      "texts": [
+        "Ôi, quái vật gì đây?",
+        " Sao ngươi kỳ dị thế?",
+        " Sao không có lông?",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1271,
+      "texts": [
+        "Tuyệt Tình Cốc ta không phải là nơi muốn đến là đến muốn đi là đi."
+      ]
+    },
+    {
+      "cfgId": 1280,
+      "texts": [
+        "Trọng địa cốc đâu phải là nơi để ngươi giở thói ngang ngược?"
+      ]
+    },
+    {
+      "cfgId": 1290,
+      "texts": [
+        "Hãy nếm mùi lợi hại của ta.",
+        " Ở đây không đến lượt ngươi giở thói ngang ngược.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1300,
+      "texts": [
+        "Trọng địa cốc đâu phải là nơi để ngươi giở thói ngang ngược?"
+      ]
+    },
+    {
+      "cfgId": 1310,
+      "texts": [
+        "Tên tiểu tặc kia, không muốn sống nữa à.",
+        " Ngươi thích lo chuyện bao đồng thì ta sẽ không khách khí với ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1320,
+      "texts": [
+        "Ta sẽ bóp nát xương sọ và hút óc của ngươi.",
+        " Loài người vô tri.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1330,
+      "texts": [
+        "Hôm nay ngươi sẽ trở thành con mồi của ta.",
+        " Kẻ khác săn thú còn ta chỉ săn người.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1340,
+      "texts": [
+        "Biệt hiệu của ta là \"Phi Tặc\", là vì ta nhanh nhẹn.",
+        " Ta có thể bay vun vút như tên.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1350,
+      "texts": [
+        "Một bữa tiệc ngon.",
+        " Tên tiểu tử, gặp ta coi như ngươi xui rồi, đừng mong sống sót.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1351,
+      "texts": [
+        "Ai dám thất lễ với cốc chủ thì sẽ biết tay ta."
+      ]
+    },
+    {
+      "cfgId": 1360,
+      "texts": [
+        "Tên tiểu tặc, chạy đâu cho thoát!"
+      ]
+    },
+    {
+      "cfgId": 1370,
+      "texts": [
+        "Tên tiểu tử này không biết chết là gì à, chớ trách ta không nể mặt."
+      ]
+    },
+    {
+      "cfgId": 1380,
+      "texts": [
+        "Ta chết cũng không giao linh chi cho ngươi.",
+        " Cần Linh Chi à? Tự hái đi.",
+        " Ta không có Linh Chi đâu.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1390,
+      "texts": [
+        "Xem ta trói ngươi nè.",
+        " Ta không có Đoạn Trường Thảo.",
+        " Tên đáng ghét này......",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1400,
+      "texts": [
+        "Hãy nếm mùi bị tơ giăng đi.",
+        " Đến đây thì đừng nghĩ chuyện sống sót rời khỏi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1410,
+      "texts": [
+        "Nọc độc của ta sẽ tiêu diệt hết tất cả.",
+        " Nơi này sẽ là nơi vùi thây ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1420,
+      "texts": [
+        "Hãy nếm mùi lợi hại của ta.",
+        " Chưa kẻ nào có thể thoát khỏi tay ta.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1430,
+      "texts": [
+        "Bọn người không biết sống chết là gì.",
+        " Oa oa......oa oa......",
+        " Cục cục......cục cục......"
+      ]
+    },
+    {
+      "cfgId": 1431,
+      "texts": [
+        "Thiên đường không đến lại muốn đến địa ngục",
+        " Ngày này năm sau là ngày giỗ của ngươi đấy",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1440,
+      "texts": [
+        "Thêm 1 hồn ma dưới tay ta.",
+        " Hãy xem sự lợi hại của ta!",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1450,
+      "texts": [
+        "Cho ngươi biết sự lợi hại của chiến mã ta.",
+        " Ta muốn bóp nát ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1460,
+      "texts": [
+        "Lại một kẻ chết dưới tay ta.",
+        " Chán sống rồi à, dám cướp đồ của ta.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1470,
+      "texts": [
+        "Trọng địa vương trướng mà dám đến làm loạn à.",
+        " Nơi này không phải muốn đến là đến muốn đi là đi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1471,
+      "texts": [
+        "Ngươi dám đấu với ta 300 hiệp?"
+      ]
+    },
+    {
+      "cfgId": 1480,
+      "texts": [
+        "Bọn man tử kia, dám đến đây thì đừng hòng thoát thân.",
+        " Ngươi đã tới số rồi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1490,
+      "texts": [
+        "Ngươi chán sống rồi à.",
+        " Nếu thế thì ta sẽ cho ngươi toại nguyện.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1500,
+      "texts": [
+        "Đừng mong sống sót dưới tay ta."
+      ]
+    },
+    {
+      "cfgId": 1510,
+      "texts": [
+        "Doãn sư đệ, là ngươi đã ép ta nói ra thôi."
+      ]
+    },
+    {
+      "cfgId": 1520,
+      "texts": [
+        "Không cần người lo!"
+      ]
+    },
+    {
+      "cfgId": 1530,
+      "texts": [
+        "Ăn thịt ngươi ta sẽ no cái bụng.",
+        " Gừ gừ......gừ gừ......",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1540,
+      "texts": [
+        "Thêm 1 hồn ma dưới tay ta.",
+        " Thật không biết lượng sức.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1550,
+      "texts": [
+        "Xem ta giẫm nát ngươi đây.",
+        " Lo chuyện bao đồng thì đừng trách ta.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1560,
+      "texts": [
+        "Thêm 1 hồn ma dưới tay ta.",
+        "Ta sẽ chặt ngươi thành trăm mảnh.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1561,
+      "texts": [
+        "Kẻ mà ta đã nhắm thì khó lòng sống sót."
+      ]
+    },
+    {
+      "cfgId": 1568,
+      "texts": [
+        "Sự khiêm tốn của ta là muốn để cả thế giới đều biết."
+      ]
+    },
+    {
+      "cfgId": 1570,
+      "texts": [
+        "Lần này không dễ dàng như trước đâu."
+      ]
+    },
+    {
+      "cfgId": 1580,
+      "texts": [
+        "Đừng ra vẻ ta đây trước mặt ta.",
+        " Nể tình ngươi còn trẻ tha cho ngươi đó.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1590,
+      "texts": [
+        "Chuyện của huynh đệ bọn ta thì liên quan gì tới ngươi hả?"
+      ]
+    },
+    {
+      "cfgId": 1600,
+      "texts": [
+        "Để bọn ta giết ngươi trước rồi mới tính."
+      ]
+    },
+    {
+      "cfgId": 1601,
+      "texts": [
+        "Ta tên là Như Thạch, là vì mạng ta cứng như đá.",
+        " Muốn thử không.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1610,
+      "texts": [
+        "Hãy chịu làm mồi cho ta đi",
+        " Đã đến đây thì đừng hòng sống sót",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1620,
+      "texts": [
+        "Lại thêm một tên tiểu tặc trộm mật ong."
+      ]
+    },
+    {
+      "cfgId": 1630,
+      "texts": [
+        "Hãy xem ta động thủ đây!"
+      ]
+    },
+    {
+      "cfgId": 1640,
+      "texts": [
+        "Thật xui cho ngươi.",
+        " Đã rơi vào tay ta, xem như chết chắc."
+      ]
+    },
+    {
+      "cfgId": 1641,
+      "texts": [
+        "Những kẻ xem thường bần đạo đều nhận cái chết."
+      ]
+    },
+    {
+      "cfgId": 1642,
+      "texts": [
+        "Đừng ép ta, kẻo ta nổi giận thì đừng mong cản được."
+      ]
+    },
+    {
+      "cfgId": 1650,
+      "texts": [
+        "Bọn ta chỉ nghe lời chưởng giáo chân nhân, hãy tiếp chiêu."
+      ]
+    },
+    {
+      "cfgId": 1660,
+      "texts": [
+        "Xem ta đối phó với ngươi đây.",
+        " Bọn man tử thật không biết điều, đại hán ban cho là đã nể mặt các ngươi."
+      ]
+    },
+    {
+      "cfgId": 1670,
+      "texts": [
+        "Này nhóc, đến trộm mật của ta à?"
+      ]
+    },
+    {
+      "cfgId": 1680,
+      "texts": [
+        "Lưỡi kiếm của ta đang khát máu."
+      ]
+    },
+    {
+      "cfgId": 1690,
+      "texts": [
+        "E là lại thêm 1 người phải bỏ mạng dưới lưỡi kiếm của ta."
+      ]
+    },
+    {
+      "cfgId": 1700,
+      "texts": [
+        "Chỉ trách số ngươi đã tận, để ta tiễn ngươi 1 đoạn."
+      ]
+    },
+    {
+      "cfgId": 1710,
+      "texts": [
+        "Biết ta đang làm gì không? Lấy mạng của ngươi đấy.",
+        " Ta muốn ngươi chết thì ngươi phải chết.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1711,
+      "texts": [
+        "Bọn phản nghịch, hãy chết đi!"
+      ]
+    },
+    {
+      "cfgId": 1720,
+      "texts": [
+        "Toàn Chân giáo đâu phải là nơi ngươi muốn đến thì đến muốn đi thì đi."
+      ]
+    },
+    {
+      "cfgId": 1730,
+      "texts": [
+        "Kẹt kẹt, kẹt kẹt!"
+      ]
+    },
+    {
+      "cfgId": 1740,
+      "texts": [
+        "Két két, két két!"
+      ]
+    },
+    {
+      "cfgId": 1750,
+      "texts": [
+        "Ta đang đói đây....máu của ngươi thật thơm!"
+      ]
+    },
+    {
+      "cfgId": 1760,
+      "texts": [
+        "Hôm nay ngươi phải chết",
+        " Để ta tiễn ngươi xuống mồ",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1761,
+      "texts": [
+        "Chỉ hận vì ta không giết hết những kẻ vô tình trên thế gian này!"
+      ]
+    },
+    {
+      "cfgId": 1770,
+      "texts": [
+        "Nộp mạng cho ta!",
+        " Kẹt kẹt......kẹt kẹt......"
+      ]
+    },
+    {
+      "cfgId": 1780,
+      "texts": [
+        "Nộp mạng cho ta!",
+        " Két két......két két......"
+      ]
+    },
+    {
+      "cfgId": 1790,
+      "texts": [
+        "Cũng có những kẻ không biết chết là gì!"
+      ]
+    },
+    {
+      "cfgId": 1800,
+      "texts": [
+        "Muốn lấy Hàn Ngọc Sàng của ta à.",
+        " Hãy tiếp chiêu.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1810,
+      "texts": [
+        "Loài người vô tri.",
+        " Ta sẽ nuốt chửng ngươi.",
+        " Nhai đầu ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1820,
+      "texts": [
+        "Hôm nay ngươi phải chết dưới tay ta.",
+        " Muốn đấu với ta à, ngươi chán sống rồi sao.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1830,
+      "texts": [
+        "Hôm nay ngươi phải chết.",
+        " Ta muốn ngươi chết thì ngươi phải chết.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1840,
+      "texts": [
+        "Ha ha, ngươi đến làm mồi cho ta à....",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1841,
+      "texts": [
+        "Gặp phải ta, xem như ngươi xui xẻo."
+      ]
+    },
+    {
+      "cfgId": 1842,
+      "texts": [
+        "Gừ......Gừ......",
+        " Ta sẽ ăn thịt ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1850,
+      "texts": [
+        "Ha ha! Lại thêm một tên đến nộp mạng.",
+        " Xem như ta tìm đúng chỗ.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1860,
+      "texts": [
+        "Hãy nếm mùi lợi hại của thiết chưởng.",
+        " Ngươi mà cũng đến đối phó ta sao.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1870,
+      "texts": [
+        "Ai cho phép ngươi xông vào nhà của lão bà.",
+        " Ngươi chán sống hả.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1880,
+      "texts": [
+        "Không biết bao nhiêu oan hồn đã chết dưới kim luân của ta.",
+        " Và ngươi cũng không ngoại lệ.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 1881,
+      "texts": [
+        "Cuộc sống thăng trầm khó tránh lỗi lầm"
+      ]
+    },
+    {
+      "cfgId": 3010,
+      "texts": [
+        "Ta là một tên trộm......",
+        " Ta ước mình có thể trộm Đào Hoa Đảo mang về nhà...",
+        ""
+      ]
+    },
+    {
+      "cfgId": 3020,
+      "texts": [
+        "Cầm rìu trong tay, bọn giặc nhát gan không dám đến gần.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 3030,
+      "texts": [
+        "Nhiều lúc ta cũng không biết mình là cường đạo hay là tên trộm.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 3040,
+      "texts": [
+        "Ta khôi ngô như vậy sao gọi là tu la?",
+        " Thực ra trước đây ta là thầy giáo, không ngờ phải không.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 3050,
+      "texts": [
+        "Xung phong, không thể buông tha!"
+      ]
+    },
+    {
+      "cfgId": 3060,
+      "texts": [
+        "Xung phong, không thể buông tha!"
+      ]
+    },
+    {
+      "cfgId": 3070,
+      "texts": [
+        "Ngươi chê lão này sống quá lâu hay là sợ ngươi chết hơi chậm?"
+      ]
+    },
+    {
+      "cfgId": 3080,
+      "texts": [
+        "Đại ca xuống ngựa đi, làm hỏng hoa trước cửa nhà ta đấy.\n\n"
+      ]
+    },
+    {
+      "cfgId": 3090,
+      "texts": [
+        "Thời niên thiếu không càn quấy, về già lấy gì mà hồi tưởng.\n"
+      ]
+    },
+    {
+      "cfgId": 3100,
+      "texts": [
+        "Nhân lúc loạn lạc, cướp đoạt một ít cũng hay."
+      ]
+    },
+    {
+      "cfgId": 3110,
+      "texts": [
+        "Cho phép ngươi vào địa bàn của ta nhưng không cho ngươi đi lại trong đó."
+      ]
+    },
+    {
+      "cfgId": 3120,
+      "texts": [
+        "Năm xưa ta cũng có vòng sắc màu, sau đó ta đã làm mất nó.\n\n"
+      ]
+    },
+    {
+      "cfgId": 3130,
+      "texts": [
+        "Nghe nói người chỉ có 2 lựa chọn, chết hoặc sống, nhưng ta muốn có lựa chọn thứ 3 là ngồi chờ chết."
+      ]
+    },
+    {
+      "cfgId": 3140,
+      "texts": [
+        "Là một thích khách, ta chỉ ước có thể đánh bại một cao thủ.\n"
+      ]
+    },
+    {
+      "cfgId": 3150,
+      "texts": [
+        "Ngươi thật gan dạ, dám để ta nhìn thấy bộ mặt thật của ngươi."
+      ]
+    },
+    {
+      "cfgId": 3160,
+      "texts": [
+        "Cứ đến mùa hè, ta lại muốn ăn tươi nuốt sống ông mặt trời."
+      ]
+    },
+    {
+      "cfgId": 3170,
+      "texts": [
+        "Hôm nay ta mới biết từ lâu mình đã trở nên vô dụng.\n"
+      ]
+    },
+    {
+      "cfgId": 3180,
+      "texts": [
+        "Mùa đông thích hợp để ngủ."
+      ]
+    },
+    {
+      "cfgId": 3190,
+      "texts": [
+        "Ta buồn không phải ta là đao khách mà vì ta chỉ có một cây đao."
+      ]
+    },
+    {
+      "cfgId": 3200,
+      "texts": [
+        "Năm xưa ta cũng là hạt giống si tình, nhưng kết quả sau cơn mưa đã bị ung mất."
+      ]
+    },
+    {
+      "cfgId": 3210,
+      "texts": [
+        "Cây muốn lặng mà gió chẳng ngừng, ta muốn yêu mà cô ấy ở nơi đâu.\n"
+      ]
+    },
+    {
+      "cfgId": 5001,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Đánh bại ta sẽ nhận được vô số tiền!",
+        " Từ Mãnh là chú ta, có gì cứ nói",
+        "."
+      ]
+    },
+    {
+      "cfgId": 5002,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Hoắc Đô là chú ta, có gì cứ nói",
+        "."
+      ]
+    },
+    {
+      "cfgId": 5003,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Lăng Ba là cô ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5004,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Cốc chủ là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5005,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Tiêu Tương là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5006,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Nhất Ông là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5007,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Đại tướng là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5008,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Ni Ma Tinh là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5009,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Lão Triệu là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5010,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Lực sĩ là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5011,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Đạo cô là cô ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5012,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Hổ Vương là chú ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 5013,
+      "texts": [
+        "Chuột à chuột ơi, thóc vàng đầy bụng!",
+        " Quách Phù là cô ta, có gì cứ nói.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7201,
+      "texts": [
+        "Ngươi muốn ta tiễn ngươi đến tây thiên? Vậy ta không khách sáo.",
+        " Chớ xem thường bổn vương, ta sẽ cho ngươi nếm mùi đau khổ.",
+        " Bọn man tử ở bên trong, e rằng không có mấy kẻ là anh hùng chân chính.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7202,
+      "texts": [
+        "Dám nhìn chằm chằm vào ta à? Coi chừng ta móc mắt của ngươi đấy",
+        " Chưa thấy cô nương xinh đẹp như vậy bao giờ à?",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7203,
+      "texts": [
+        "Ngươi chán sống rồi à.",
+        " Nếu thế thì ta sẽ cho ngươi toại nguyện.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7204,
+      "texts": [
+        "Kiếm của bổn cô nương không giết kẻ hèn nhát vô danh.",
+        " Ngươi giống như quả bí đao yếu ớt.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7205,
+      "texts": [
+        "Tên tiểu tặc kia, không muốn sống nữa à.",
+        " Ngươi thích lo chuyện bao đồng thì ta sẽ không khách khí với ngươi.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7206,
+      "texts": [
+        "Tên tiểu tử này không biết chết là gì à, chớ trách ta không nể mặt."
+      ]
+    },
+    {
+      "cfgId": 7207,
+      "texts": [
+        "Xem ta trói ngươi nè.",
+        " Ta không có Đoạn Trường Thảo.",
+        " Tên đáng ghét này......",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7208,
+      "texts": [
+        "Ngươi dám đấu với ta 300 hiệp?"
+      ]
+    },
+    {
+      "cfgId": 7209,
+      "texts": [
+        "Thiên Quan này là nơi chôn ngươi."
+      ]
+    },
+    {
+      "cfgId": 7210,
+      "texts": [
+        "Rõ ràng là chúng vô liêm sỉ, nhưng lại khiến ta không nói được gì."
+      ]
+    },
+    {
+      "cfgId": 7211,
+      "texts": [
+        "Xem ta đối phó với ngươi đây.",
+        " Bọn man tử thật không biết điều, đại hán ban cho là đã nể mặt các ngươi."
+      ]
+    },
+    {
+      "cfgId": 7212,
+      "texts": [
+        "Chỉ hận vì ta không giết hết những kẻ vô tình trên thế gian này!"
+      ]
+    },
+    {
+      "cfgId": 7213,
+      "texts": [
+        "Không biết bao nhiêu oan hồn đã chết dưới kim luân của ta.",
+        " Và ngươi cũng không ngoại lệ.",
+        ""
+      ]
+    },
+    {
+      "cfgId": 7316,
+      "texts": [
+        "Hỡi các con, hãy mau giết những kẻ thối tha này đi."
+      ]
+    },
+    {
+      "cfgId": 11001,
+      "texts": [
+        "10 năm đèn sách cuối cùng không có duyên thi trạng nguyên!",
+        " Hừm, tên lùn kia, ngươi có thể vượt qua ải này không?",
+        ""
+      ]
+    },
+    {
+      "cfgId": 13033,
+      "texts": [
+        "Tìm được ta chứng tỏ bản lĩnh của ngươi không nhỏ, có lấy được bảo vật của ta hay không thì còn dựa vào vận may của ngươi."
+      ]
+    },
+    {
+      "cfgId": 2457,
+      "texts": [
+        "Tuần tra Tương Dương, giữ yên bờ cõi!",
+        "Kẻ nào gây rối trong thành, chớ trách quân pháp vô tình.",
+        "Thành Tương Dương còn, Đại Tống còn!",
+        "Quân Mông Cổ còn rình ngoài thành, chớ lơ là!",
+        "Phố xá đông vui thế này, ắt nhờ phúc của thành chủ.",
+        "Đi thêm một vòng nữa rồi đổi ca."
+      ]
+    },
+    {
+      "cfgId": 21101,
+      "texts": [
+        "Sóc à sóc ơi, quả thông đầy túi!",
+        "Thông của ta, đừng hòng lấy được!",
+        "Chạy mau, chạy mau, có người tới kìa!",
+        "Hì hì, chậm chân thế thì sao bắt nổi ta?"
+      ]
+    },
+    {
+      "cfgId": 21105,
+      "texts": [
+        "Sóc à sóc ơi, quả thông đầy túi!",
+        "Tương Dương rộng thế này, bắt được ta mới tài!",
+        "Đánh mãi mới rụng một sợi lông, hì hì!",
+        "Ai nhanh tay thì được Thông nha!",
+        "Thành chủ cũng chẳng bắt nổi ta đâu!"
+      ]
+    }
+  ]
+}
