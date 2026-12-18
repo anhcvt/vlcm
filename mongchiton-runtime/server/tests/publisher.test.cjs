@@ -96,6 +96,24 @@ test('a publisher scene sells exactly its shop-items list, split across its merc
     'the union across the scene merchants is exactly the publisher list');
 });
 
+test('opening a shop sends the S240 defs of goods the client lacks, before the S246 list (docs/BUGS.md #1)', { skip: !present }, () => {
+  // The client's NPC shop panel drops rows it has no def for and never asks, so without these
+  // defs Lưu Thủ Nghĩa's drug shop at 20001 opened empty.
+  const npc = require('../../resolved-data/scene/20001.json').npcs.find(n => n.nickname === 'Thuốc');
+  const { call, packets } = invWithShops({ scene: 20001, x: npc.x, y: npc.y, copper: 0 });
+  call(266, w => w.i32(npc.id));
+  const ids = packets.map(p => p.id);
+  assert.ok(ids.includes(240) && ids.indexOf(240) < ids.indexOf(246), 'S240 defs come before S246');
+  const listed = new Set(), b = packets.find(p => p.id === 246).b;
+  for (let i = 0, n = b.readUInt16BE(5); i < n; i++) listed.add(b.readInt32BE(7 + i * 8));
+  // S240 rows are variable length (names), so look for each listed id's i32 in the frame.
+  const d = packets.find(p => p.id === 240).b, i32 = id => { const x = Buffer.alloc(4); x.writeInt32BE(id); return x; };
+  assert.equal(d.readUInt16BE(0), listed.size, 'one def per listed good');
+  for (const id of listed) assert.ok(d.includes(i32(id)), `def ${id} is sent`);
+  packets.length = 0; call(266, w => w.i32(npc.id));
+  assert.ok(!packets.some(p => p.id === 240), 'defs are sent once per socket');
+});
+
 test('a preset-star/opt weapon bought from a publisher shop arrives with its presets on the instance', { skip: !present }, () => {
   // 101111 Mộc Côn (task-items.json): presetStars [1,1,1], presetOpts, presetInnate 6, a Thợ Rèn weapon at 20001.
   const def = catalogById.get(101111);

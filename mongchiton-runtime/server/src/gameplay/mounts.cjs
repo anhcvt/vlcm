@@ -48,15 +48,18 @@ module.exports=function({send,save,onChange,canRide=()=>true,speed,world,invento
   function spawnWild(scene){for(const d of wildDefinitions.filter(v=>v.scene===scene)){
     if(wild.has(d.entityId)||!models[d.horseId]||(respawnAt.get(d.entityId)||0)>now())continue;
     const horse={...d};const model=models[d.horseId];
-    horse.entity={id:d.entityId,scene:d.scene,x:d.x,y:d.y,write:w=>w.u32(d.entityId).u8(3).str(model[0]).i32(d.cfgId).i32(d.model||model[1]).u8(0).u16(1).i16(d.x).i16(d.y).u8(0).i32(1).i32(1).u8(0).u8(0).u16(0)};
+    horse.entity={id:d.entityId,scene:d.scene,x:d.x,y:d.y,write:w=>w.u32(d.entityId).u8(3).str(model[0]).i32(d.cfgId).i32(d.model||model[1]).u8(0).u16(needLevel(d.horseId)).i16(d.x).i16(d.y).u8(0).i32(1).i32(1).u8(0).u8(0).u16(0)};
     wild.set(d.entityId,horse);world.add(horse.entity);
   }}
+  // A wild horse shows (as its [LV] label, LOCAL choice) and requires the level its mount is used at.
+  function needLevel(horseId){return growth.rules.useLevel?.[horseId]||1;}
   function cancel(ws){delete ws.mountCapture;send(ws,362,w=>w.u8(0).u16(0));}
   function captureValid(ws,c){const r=ws.role,d=wild.get(c.entityId);return d&&r.scene===d.scene&&r.x===c.x&&r.y===c.y&&Math.max(Math.abs(r.x-d.x),Math.abs(r.y-d.y))<=2&&canRide(ws)&&init(r).list.length<init(r).maxSlot;}
   function capture(ws,id,b){
     if(b.length!==(id===354?4:0))throw Error('mount capture length');
     if(!ws.ready)return true;
     if(id===354){const d=wild.get(b.readUInt32BE());const c={entityId:d?.entityId,x:ws.role.x,y:ws.role.y,finishAt:now()+3000};
+      if(d&&(ws.role.level||1)<needLevel(d.horseId)){notice(ws,'Cần đạt cấp '+needLevel(d.horseId)+' mới bắt được '+models[d.horseId][0]+'.');return true;}
       if(!d||!captureValid(ws,c)){notice(ws,'Chưa đủ điều kiện bắt thú, thú ở quá xa hoặc chuồng đã đầy.');return true;}
       ws.mountCapture=c;send(ws,362,w=>w.u8(2).u16(3000));return true;
     }

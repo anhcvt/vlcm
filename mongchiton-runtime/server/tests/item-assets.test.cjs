@@ -237,3 +237,11 @@ test('using a cung or ống tiêu shows its kind-5 look on the character and cle
   role.weapon.xiao.visible = true;
   assert.deepEqual(entries({ ...role, look: [{ kind: 5, avatar: 10131 }] }).filter(e => e.kind === 5), [{ kind: 5, avatar: 10131 }]);
 });
+
+test('every local item draws a mirrored bag icon (docs/BUGS.md #4)', () => {
+  // The bag draws /res/data/ico_big/ico<iconBig>.png. Local items used placeholder ids with no file.
+  const local = createInventory.itemDefinitions.filter(d => / \(local|\(VIP\)/.test(d.name) || [900031].includes(d.id));
+  assert.ok(local.length >= 17);
+  for (const d of local)
+    assert.ok(fs.existsSync(path.join(H5, 'res/data/ico_big/ico' + (d.iconBig ?? d.icon) + '.png')), `${d.id} ${d.name}`);
+});

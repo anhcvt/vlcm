@@ -23,7 +23,7 @@ test('airborne movement never snaps the camera',{timeout:10000},async()=>{
   a.messages.length=0;b.messages.length=0;
   a.ws.send(frame(10061,Buffer.from([0,85,0,92,3,0x33,0x30,0])));
   await until(()=>b.messages.some(p=>p.readInt32BE(2)===105));
-  const cast=Buffer.alloc(8);cast.writeInt32BE(51011);cast.writeUInt32BE(500001,4);a.ws.send(frame(200,cast));
+  const cast=Buffer.alloc(8);cast.writeInt32BE(50000);cast.writeUInt32BE(500001,4);a.ws.send(frame(200,cast));
   await until(()=>a.messages.some(p=>p.readInt32BE(2)===110)&&b.messages.some(p=>p.readInt32BE(2)===110));
   assert.deepEqual(a.messages.find(p=>p.readInt32BE(2)===110),b.messages.find(p=>p.readInt32BE(2)===110));
   // Stale walking and tile reports during a jump must not snap the camera,

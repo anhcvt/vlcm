@@ -53,6 +53,17 @@ const PATCHES = Object.freeze([
     find: '.kf-menu-btn{position:relative;isolation:isolate;width:80px;height:20px;padding:0;border:0;background:none;color:var(--c-blue50);text-align:center;line-height:19px;white-space:nowrap;cursor:pointer}',
     replace: '.kf-menu-btn{position:relative;isolation:isolate;width:80px;min-height:20px;height:auto;padding:3px 2px;border:0;background:none;color:var(--c-blue50);text-align:center;line-height:14px;white-space:normal;cursor:pointer}' },
   ...Object.entries(TRACKER_PAGES).map(([id, page]) => ({ id, file: 'web:' + page, find: GTM, replace: '' })),
+  // Portal click (docs/BUGS.md #10): usePortal only walks to a clicked portal and sends C10051
+  // Transport if the player is already within 1 tile, and onMainArrive sends nothing, so one click
+  // never crossed. Keyboard walking (checkPortalPull) and the quest route (main.js beginHop) do send
+  // it on arrival. Remember the clicked portal in `arrive` (startRoute resets it to Ie, so any other
+  // move cancels it) and send Transport on arrival when within 1 tile, as usePortal itself does.
+  { id: 'portal-click-walk', file: BUILD + 'chunk-RULH24N7.js', variant: 'readable',
+    find: 'if (this.moveTo(b8.x, b8.y)) return !0;',
+    replace: 'if (this.moveTo(b8.x, b8.y)) return ((this.arrive = b8), !0);' },
+  { id: 'portal-click-arrive', file: BUILD + 'chunk-RULH24N7.js', variant: 'readable',
+    find: 'b8 === qo ? this.checkAutoAttack() : b8 === Vo && this.npcArrived(),',
+    replace: 'b8 === qo ? this.checkAutoAttack() : b8 === Vo ? this.npcArrived() : b8 && typeof b8 == "object" && this.scene.main && me(this.scene.main.tx, this.scene.main.ty, b8.x, b8.y) <= 1 && this.socket.send(aJ.Transport, (bg) => bg.i16(b8.x).i16(b8.y)),' },
 ]);
 
 function count(text, find) {

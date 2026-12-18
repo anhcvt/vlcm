@@ -26,6 +26,29 @@ const localDefs = [...gear,...vipGear,
   // (luckycard.json #属性打造卡); the id, icon and the general-store price are local (no captured record).
   { id: 900031, name: 'Bùa May Mắn', icon: 4003, kind: 1, stack: 99, drugType: 0, value: 0, buyPrice: 200000, salePrice: 0 },
 ];
+// Local items had placeholder icons (4003, 3138, 3312, 4000) with no file in the mirror, so the bag
+// drew them blank (docs/BUGS.md #4). Each borrows the [icon, iconBig] of the closest original item,
+// whose ico_big file is mirrored: the original noted on the right.
+const BORROWED_ICONS = {
+  900101: [2873, 2879],   // Kiếm Tân Thủ      <- 101121 Hùng Hoàng Kiếm (level 1 sword)
+  2011:   [2873, 2879],   // Kiếm Tinh Luyện   <- 101121
+  101999: [2873, 2879],   // Chí Tôn Thần Kiếm <- 101121
+  900102: [2518, 2542],   // Áo Tân Thủ        <- 103121 Khôi Bố Bào (level 1 robe)
+  2012:   [2518, 2542],   // Áo Tinh Luyện     <- 103121
+  103999: [2518, 2542],   // Chí Tôn Bảo Y     <- 103121
+  900103: [2705, 2711],   // Nhẫn Tân Thủ      <- 109101 Thiết Chỉ Hoàn (level 1 ring)
+  900021: [2789, 2795],   // Yên Ngựa  (slot 21) <- 121101 Sinh Bì Yên
+  900022: [2744, 2750],   // Giáp Ngựa (slot 22) <- 122101 Dây Thừng
+  900023: [2775, 2781],   // Móng Ngựa (slot 23) <- 123101 Mộc Đăng
+  900024: [2765, 2771],   // Dây Cương (slot 24) <- 124101 Sinh Thiết Đề
+  900025: [3241, 3275],   // Sữa Ngựa          <- 30402 Sữa Ngựa
+  900020: [2464, 2483],   // Cỏ Thú Cưỡi       <- 30401 Cỏ Khô
+  900013: [2229, 2258],   // Bùa Mở Rương      <- 1013 Bùa Mở Rương
+  900001: [2469, 2488],   // Kim Sang Dược     <- 30101 Quy Đơn
+  900002: [2470, 2489],   // Nội Lực Đan       <- 30102 Thủy Đơn
+  900031: [5043, 5050],   // Bùa May Mắn       <- 9127 Bùa May Mắn
+};
+for (const d of localDefs) if (BORROWED_ICONS[d.id]) [d.icon, d.iconBig] = BORROWED_ICONS[d.id];
 const originalIds = new Set(originalMall.items.map(d=>d.id));
 const mountItems=require('../../../resolved-data/mount-items.json');
 // Definitions generated from the captured tables (weapon/wedding/prestige/mentor) plus the ones the
@@ -163,8 +186,8 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
     r.wallet ??= {gold:1000,locked:0};
     r.inventory ??= { pages: 1, slots: [ { slot: 100, id: 900001, count: 20 }, { slot: 101, id: 900002, count: 20 } ], cooldown: 0, originalCatalogVersion: CATALOG_VERSION };
   }
-  // The client draws a bag or worn record only once it holds the item's S240 definition, and its bag and
-  // character panels never ask for one (only shops, mail, achievements... call askDefs). The login S240
+  // The client draws a bag or worn record only once it holds the item's S240 definition, and its bag,
+  // character and NPC shop panels never ask for one (mail, achievements... call askDefs). The login S240
   // carries the core catalog alone, so a held publisher item (e.g. admin gear 101121) showed as an empty
   // slot with just its star badge. held() sends, before any S241, the defs of held ids this socket has
   // not been given yet (plus their quality colours), in frames that stay under the u16 frame cap.
@@ -351,6 +374,10 @@ module.exports = function inventory({ send, save, stats, mana, self, sheet, useB
     }
     if(id===266) {
       ws.itemShop={npcId:npc.id,scene:r.scene};
+      // The NPC shop panel (chunk-ZA7VZY6M buildList) skips every row whose definition it does not
+      // hold and never asks for one, so publisher goods outside the login defs made the shop look
+      // empty (Lưu Thủ Nghĩa's 7 drugs at 20001). Send the missing S240 defs before the S246 list.
+      held(ws,goods);
       send(ws,246,w=>{w.i32(npc.id).u8(type).u16(goods.length);for(const d of goods)w.i32(d.id).i32(d.buyPrice);});
       return true;
     }

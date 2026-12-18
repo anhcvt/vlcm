@@ -1,5 +1,7 @@
 {
   "source": "Client-confirmed material identities; local balance for amounts, costs and success rates. Slot expansion is free on this local server.",
+  "useLevelSource": "Level a role needs to catch (and the mount panel shows) per horse id. 12101 Hoàng Mã 1 and 12111 Hắc Mã 10 are the captured useLevel (resolved-data/original-mount-stats.json); 12211 Xích Thố 20 and 12311 Đích Lô 30 were supplied by the user on 2026-12-18 (no capture of those two).",
+  "useLevel": { "12101": 1, "12111": 10, "12211": 20, "12311": 30 },
   "maxSlots": 10,
   "slotItem": 0,
   "slotCount": 0,

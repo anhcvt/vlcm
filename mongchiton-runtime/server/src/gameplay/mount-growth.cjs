@@ -13,6 +13,9 @@ function prepare(m){
  }
  if(!m.statBase.dreams){const sample=samples.find(s=>s.horseId===m.statBase.horseId&&s.savvy===m.statBase.savvy)||samples.find(s=>s.horseId===m.statBase.horseId)||samples[0];m.statBase.dreams=sample.dreams.slice();m.statBase.dream=sample.dream;}
  if(!m.skillVersion){if(!m.skills.length)m.skills=[55002];m.skillVersion=1;}
+ // The per-horse level comes from mount-rules useLevel when known: Xích Thố/Đích Lô have no sample of
+ // their own and borrow Hắc Mã's, whose useLevel (10) was wrong for them (docs/BUGS.md #12).
+ if(rules.useLevel?.[m.horseId])m.statBase.useLevel=rules.useLevel[m.horseId];
  m.dream??=0;m.spirit??=0;m.made??=0;m.gear??=[];m.cooldowns??={};return m;
 }
 function expMax(m){prepare(m);return m.statBase.expMax*m.grade;}

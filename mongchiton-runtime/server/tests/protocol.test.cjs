@@ -122,7 +122,7 @@ test("original client HTTP and binary login, movement persistence, invalid sessi
     state = JSON.parse(fs.readFileSync(path.join(dir, "state.json")));
     assert.equal(state.roles[0].free, 7);
     const slot = Buffer.alloc(5);
-    slot.writeInt32BE(51011);
+    slot.writeInt32BE(50000);
     slot[4] = 4;
     ws.send(frame(201, slot));
     ws.send(frame(2, Buffer.from([0, 0, 78, 33])));
@@ -132,15 +132,15 @@ test("original client HTTP and binary login, movement persistence, invalid sessi
     ws.send(frame(10061, walkToTarget));
     await new Promise((r) => setTimeout(r, 40));
     const cast = Buffer.alloc(8);
-    cast.writeInt32BE(51011);
+    cast.writeInt32BE(50000);
     cast.writeUInt32BE(500001, 4);
     ws.send(frame(200, cast));
     const lostHp = (b) => b.readInt32BE(10) < 2_000_000_000 && b.readInt32BE(14) === 2_000_000_000;
     await until(() => sent(214) && sent(110, lostHp));
     assert.ok(sent(214), "cast animation");
     assert.ok(sent(110, lostHp), "target lost HP");
-    await until(() => (state = readState()).roles[0].known["51011"]?.slot === 4);
-    assert.equal(state.roles[0].known["51011"].slot, 4);
+    await until(() => (state = readState()).roles[0].known["50000"]?.slot === 4);
+    assert.equal(state.roles[0].known["50000"].slot, 4);
     const walletBefore = state.roles[0].wallet.gold;
     destination.writeInt32BE(20002);
     ws.send(frame(2041, destination));

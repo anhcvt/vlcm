@@ -10,6 +10,13 @@ const combatPower = require("./combat-power.cjs");
 // S109 Attack in the client's field order (attacker, target, skill, dmg, flags, hp).
 const { writeAttack, FLAG: HIT } = require("../combat/attack-packet.cjs");
 const byId = new Map(definitions.map((d) => [d.id, d]));
+// LOCAL rule from the user (2026-12-18, docs/BUGS.md #3): every hit on a Chuột (the 5001-5013 critter
+// family, captured HP 10-90 at levels 5-45) removes 2 HP, so a Chuột takes as many hits as its level.
+// The capture (full-capture.json) counts S109 frames but keeps none, so the original number is the
+// user's observation. Chuột Mê Cung (13033, a dungeon monster) is a different name and is not affected.
+const FIXED_HIT = { Chuột: 2 };
+const hitDamage = (target, damage) => (target?.cfgId && FIXED_HIT[target.name]) || damage;
+const byBook = new Map(definitions.filter((d) => d.book).map((d) => [d.book, d]));
 // MP cost of the Giáng Long chưởng tiers (88001-88003, gl18.cjs), which have no skill-runtime
 // rule: the original client's tooltip formula, chunk-YK442HTZ `ut` = round(10 + res.depValue *
 // level / 10) (the client uses it when the server's mpCost is 0). The chưởng's level is the thức
@@ -37,14 +44,15 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
     // Ám khí damage-over-time (weapon.cjs buffSpec): HP per second from the shot, sent as S109 with the
     // DOT flag (the client's landDot) so the tick shows like the original's.
     if(e.dps){
-      const exact=(e.fractionalDamage||0)+e.dps*elapsed/1000,damage=Math.min(actor.hp,Math.floor(exact));
-      e.fractionalDamage=exact-Math.floor(exact);if(damage<=0)return;actor.hp-=damage;
+      const exact=(e.fractionalDamage||0)+e.dps*elapsed/1000;let damage=Math.min(actor.hp,Math.floor(exact));
+      e.fractionalDamage=exact-Math.floor(exact);if(damage<=0)return;damage=Math.min(actor.hp,hitDamage(actor,damage));actor.hp-=damage;
       for(const peer of world.observers(entity)){send(peer,109,w=>writeAttack(w,{attacker:e.sourceId||0,target:entity.id,skill:e.id,dmg:damage,flags:HIT.DOT,hp:actor.hp}));send(peer,110,w=>w.u32(entity.id).i32(actor.hp).i32(actor.maxHp||DUMMY_MAX_HP));}
       if(actor.hp===0){const by=online(e.sourceId);if(by&&e.anqi&&actor.cfgId)weapon.counted(by,'kill');killed(actor,e.sourceId||0);}
       save();return;
     }
     const exact=(e.fractionalDamage||0)+(actor.maxHp||DUMMY_MAX_HP)*e.perSecond*elapsed/1000;
-    const damage=Math.min(actor.hp,Math.floor(exact));e.fractionalDamage=exact-Math.floor(exact);
+    let damage=Math.min(actor.hp,Math.floor(exact));e.fractionalDamage=exact-Math.floor(exact);
+    if(damage>0)damage=Math.min(actor.hp,hitDamage(actor,damage));
     actor.hp-=damage;
     for(const peer of world.observers(entity)) send(peer,110,w=>w.u32(entity.id).i32(actor.hp).i32(actor.maxHp||DUMMY_MAX_HP));
     if(actor.hp===0) killed(actor,e.sourceId||0);
@@ -160,7 +168,7 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
     self,
     sheet,
     // Items that open a panel or grant a weapon, tried before the generic buff rules.
-    useMount:(ws,item)=>mounts.use(ws,item)||tuteng.use(ws,item)||weapon.use(ws,item)||dck.use(ws,item)||luckycard.use(ws,item),
+    useMount:(ws,item)=>mounts.use(ws,item)||tuteng.use(ws,item)||weapon.use(ws,item)||dck.use(ws,item)||luckycard.use(ws,item)||skillBook(ws,item),
     // A bow / Động Tiêu (kind 2, position 19) activated from the bag arrives as C261 equip.
     useWeapon:(ws,item)=>weapon.use(ws,item),
     useBuff: (ws,item,def,desc,count,notice) => require('../movement/jump-appearance.cjs').use(ws,item,count,{notify:notice,save,changed:syncJumpAppearance}) || itemBuffs.use(ws,item,def,desc,count,notice),
@@ -187,7 +195,7 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
       targets:ws=>dummies.get(where(ws))?.values()||[],
       canAct:ws=>ws.ready&&!jump.flying(ws)&&!effects.blocked(ws.entity)&&currentHp(ws.role)>0,
       heal:(ws,id,n)=>{if(id===55001){if(!inventory.grant(ws.role,900025,1)){notice(ws,'Túi đầy, không thể nhận sữa ngựa.');return;}inventory.snapshot(ws);}else if(id===55006)ws.role.combat.mp=Math.min(stats(ws.role).mp,mana(ws)+n);else if(id===55007)ws.role.combat.pp=Math.min(stats(ws.role).pp,jump.pp(ws)+n);else ws.role.combat.hp=Math.min(stats(ws.role).hp,currentHp(ws.role)+n);resources(ws);self(ws);save();},
-      hurt:(ws,d,id,n)=>{monsterAI.engage(d,ws);n=Math.min(combo.damage(ws,d,n),d.hp);d.hp-=n;broadcast(d,109,w=>writeAttack(w,{attacker:ws.role.id,target:d.id,skill:id,dmg:n,hp:d.hp}));broadcast(d,110,w=>w.u32(d.id).i32(d.hp).i32(d.maxHp));if(d.hp===0)killed(d,ws.role.id);save();}
+      hurt:(ws,d,id,n)=>{monsterAI.engage(d,ws);n=Math.min(hitDamage(d,combo.damage(ws,d,n)),d.hp);d.hp-=n;broadcast(d,109,w=>writeAttack(w,{attacker:ws.role.id,target:d.id,skill:id,dmg:n,hp:d.hp}));broadcast(d,110,w=>w.u32(d.id).i32(d.hp).i32(d.maxHp));if(d.hp===0)killed(d,ws.role.id);save();}
     }),
     wildDefinitions:(()=>{const fs=require('fs'),p=require('path').join(__dirname,'../../data/wild-mounts.json'),local=fs.existsSync(p)?JSON.parse(fs.readFileSync(p)):[];const grid=collision?.maps?.get(20030);const horses=require('./monsters.cjs').allSpawns(20030,grid).filter(row=>require('./wild-horses.cjs').horseId(20030,row.cfgId)).map(row=>({entityId:row.id,scene:20030,cfgId:row.cfgId,horseId:require('./wild-horses.cjs').horseId(20030,row.cfgId),model:row.model,x:row.x,y:row.y}));return [...local,...horses];})(),
     canRide:ws=>!jump.flying(ws)&&!effects.blocked(ws.entity)&&currentHp(ws.role)>0,
@@ -223,7 +231,7 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
       }
       if(t.hp<=0||t.respawning)continue;
       monsterAI.engage(t,ws);
-      const n=Math.min(t.hp,shot.damage);t.hp-=n;
+      const n=Math.min(t.hp,hitDamage(t,shot.damage));t.hp-=n;
       broadcast(t,109,w=>writeAttack(w,{attacker:r.id,target:t.id,skill:shot.skill,dmg:n,hp:t.hp}));
       broadcast(t,110,w=>w.u32(t.id).i32(t.hp).i32(t.maxHp||DUMMY_MAX_HP));
       if(t.hp===0){if(t.cfgId)weapon.counted(ws,'kill');killed(t,r.id);}
@@ -334,11 +342,29 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
     r.known ||= {};
     r.combat ||= { cooldowns: {}, castUntil: 0 };
     r.combat.buffs ||= {};
-    const starter = definitions.find(
-      (d) => d.party === r.party && d.needLevel === 1 && d.mode === 1,
-    );
+    // A new role knows only Đánh Thường. The sect's first skill (needLevel 1) is learned from its
+    // book, the per-sect reward of main quest 4050 Xua Đuổi Cáo Trắng (docs/BUGS.md #2). Roles saved
+    // before this change already hold it and keep it.
     r.known[50000] ||= { level: 1, slot: 2 };
-    if (starter) r.known[starter.id] ||= { level: 1, slot: 1 };
+  }
+  // Using a skill book (skills.json `book` = the item id) teaches its skill: right sect, level
+  // reached, not known yet. The skill takes the first free quick-bar slot, as the starter did.
+  function skillBook(ws, item) {
+    const d = byBook.get(item.id), r = ws.role;
+    if (!d) return false;
+    if (d.party && d.party !== r.party) notice(ws, "Môn phái không phù hợp, không thể học " + d.name + ".");
+    else if ((r.level || 1) < (d.needLevel || 1)) notice(ws, "Cần đạt cấp " + d.needLevel + " để học " + d.name + ".");
+    else if (r.known[d.id]) notice(ws, "Đã học " + d.name + " rồi.");
+    else {
+      const used = new Set(Object.values(r.known).map((k) => k.slot).filter(Boolean));
+      const slot = attackSkill(d) ? [1, 3, 4, 5, 6, 7, 8, 9, 10].find((n) => !used.has(n)) || 0 : 0;
+      r.known[d.id] = { level: 1, slot };
+      item.count--;
+      save();
+      state(ws);
+      notice(ws, "Đã học được võ công " + d.name + ".");
+    }
+    return true;
   }
   function stats(r) {
     init(r);
@@ -819,7 +845,7 @@ module.exports = function gameplay({ send, clients, save, world, collision, role
           const proc=acupoint({caster:r,target:d.entity,skill:procDef,definitions:byId});
           if(proc&&currentHp(d.player.role)>0){effects.apply(d.entity,proc);broadcast(d,216,w=>w.u32(d.id).i32(53010));}}
         continue;}
-      damage = combo.damage(ws,d,damage);
+      damage = hitDamage(d, combo.damage(ws,d,damage));
       monsterAI.engage(d,ws);
       const removedHp = Math.min(d.hp, damage);
       d.hp = Math.max(0, d.hp - damage);
