@@ -22,10 +22,21 @@
 // buttons are 80 px wide with nowrap, which is why the client shortened them, so kungfu.css lets a
 // button wrap to two lines (one-line buttons keep their 20 px height). Readable form only for the JS:
 // with CLIENT_READABLE=0 the encoded strings are left as they are.
+//
+// No third-party trackers (user decision, 2026-12-18): the three mirrored pages (portal, /choi/,
+// /auto/) load the publisher's Google Tag Manager container GTM-WDRFDZDH, which in turn loads the
+// Facebook Pixel (connect.facebook.net). Both lines (the gtm.js tag and the gtag/dataLayer stub) are
+// dropped; nothing else in the client calls gtag or dataLayer. Pages outside the CDN are keyed
+// 'web:<path under client/h5.mongchiton.vn>'. The /choi/ click shim that tames GTM's click
+// listeners stays: it only wraps listeners whose stack comes from googletagmanager.com, so it is inert.
 const crypto = require('crypto');
 
 const BUILD = 'v/7c1bebf98598/src/';
 const DUGU = 'Độc Cô Cửu Kiếm', GL18 = 'Giáng Long Thập Bát Chưởng';
+const GTM =
+  '    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WDRFDZDH"></script>\n' +
+  '    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);</script>\n';
+const TRACKER_PAGES = Object.freeze({ 'no-gtm-portal': 'index.html', 'no-gtm-choi': 'choi/index.html', 'no-gtm-auto': 'auto/index.html' });
 // Each entry: { id, file: BUILD + '<chunk>.js', find: "<exact text>", replace: "<text>", variant? }.
 const PATCHES = Object.freeze([
   { id: 'kf-tab-dugu', file: BUILD + 'main.js', variant: 'readable',
@@ -41,6 +52,7 @@ const PATCHES = Object.freeze([
   { id: 'kf-tab-wrap', file: 'v/7c1bebf98598/css/kungfu.css',
     find: '.kf-menu-btn{position:relative;isolation:isolate;width:80px;height:20px;padding:0;border:0;background:none;color:var(--c-blue50);text-align:center;line-height:19px;white-space:nowrap;cursor:pointer}',
     replace: '.kf-menu-btn{position:relative;isolation:isolate;width:80px;min-height:20px;height:auto;padding:3px 2px;border:0;background:none;color:var(--c-blue50);text-align:center;line-height:14px;white-space:normal;cursor:pointer}' },
+  ...Object.entries(TRACKER_PAGES).map(([id, page]) => ({ id, file: 'web:' + page, find: GTM, replace: '' })),
 ]);
 
 function count(text, find) {
@@ -93,4 +105,4 @@ function createPatcher({ enabled = process.env.CLIENT_PATCHES !== '0', patches =
   return { apply, enabled, files: [...byFile.keys()] };
 }
 
-module.exports = { createPatcher, PATCHES, count };
+module.exports = { createPatcher, PATCHES, TRACKER_PAGES, count };

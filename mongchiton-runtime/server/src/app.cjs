@@ -46,7 +46,7 @@ const TEXT_EXT = new Set([".html", ".js", ".css", ".json"]);
 // main.js is 2 MB; the rewrites and the hash run once, not per request). Bounded by total bytes.
 const textCache = new Map();
 let textCacheBytes = 0;
-function textResponse(source, cdnKey, variant) {
+function textResponse(source, patchKey, variant) {
   const st = fs.statSync(source), stamp = st.mtimeMs + ":" + st.size;
   const hit = textCache.get(source);
   if (hit && hit.stamp === stamp) return hit;
@@ -58,7 +58,7 @@ function textResponse(source, cdnKey, variant) {
     .replaceAll("https://h5.mongchiton.vn", "");
   const swap = REGISTER_LINK[variant === "readable" ? "readable" : "original"];
   text = text.replaceAll(swap[0], swap[1]);
-  if (cdnKey) text = clientPatches.apply(cdnKey, text, variant || undefined).text;
+  if (patchKey) text = clientPatches.apply(patchKey, text, variant || undefined).text;
   const data = Buffer.from(text);
   const tag = variant === "readable" ? "r-" : variant === "original" ? "o-" : "";
   const entry = { stamp, data, etag: '"vlcm-' + tag + crypto.createHash("sha1").update(data).digest("hex").slice(0, 20) + '"' };
@@ -337,6 +337,8 @@ const server = http.createServer(async (req, res) => {
     }
     // Patch, mobtalk and readable-copy lookups are keyed by the mirror path under the CDN root.
     const cdnKey = file.startsWith(CDN + path.sep) ? path.relative(CDN, file).split(path.sep).join("/") : null;
+    // Pages outside the CDN (portal, /choi/, /auto/) are patched under 'web:<path>' (client-patches.cjs).
+    const patchKey = cdnKey ?? (file.startsWith(WEB + path.sep) ? "web:" + path.relative(WEB, file).split(path.sep).join("/") : null);
     // A table this server re-encrypted (src/mobtalk.cjs) replaces the mirrored bytes.
     const generated = cdnKey ? mobtalk.serve(cdnKey) : null;
     const ext = path.extname(file);
@@ -364,7 +366,7 @@ const server = http.createServer(async (req, res) => {
           console.warn(`[client-readable] ${cdnKey} has no readable copy; serving the obfuscated mirror (npm run client:readable)`);
         }
       }
-      ({ data, etag } = textResponse(source, cdnKey, variant));
+      ({ data, etag } = textResponse(source, patchKey, variant));
     } else data = fs.readFileSync(file);
     // Text and generated files are revalidated on every load (no-cache + ETag of the final bytes), so
     // a browser never mixes readable and obfuscated chunks or keeps an older patch set, and an

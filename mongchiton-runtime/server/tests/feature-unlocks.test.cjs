@@ -10,10 +10,13 @@ const { WebSocket } = require('ws');
 const { Writer } = require('../src/network/codec.cjs');
 const Unlocks = require('../src/gameplay/unlocks.cjs');
 const Weapon = require('../src/gameplay/weapon.cjs');
-const { createPatcher, PATCHES, count } = require('../src/client-patches.cjs');
+const { createPatcher, PATCHES, TRACKER_PAGES, count } = require('../src/client-patches.cjs');
 
 const CDN = path.join(__dirname, '../../client/cdn-mct.tepaylink.vn/h5');
 const mirror = (file) => fsSync.readFileSync(path.join(CDN, file), 'utf8');
+const WEB = path.join(__dirname, '../../client/h5.mongchiton.vn');
+const page = (file) => fsSync.readFileSync(path.join(WEB, file), 'utf8');
+const TRACKERS = /googletagmanager|GTM-WDRFDZDH|gtag|dataLayer|facebook/;
 
 function readFeatures(body) {
   const ids = new Map();
@@ -82,13 +85,14 @@ const READABLE_SITES = [
 const readable = (file) => fsSync.readFileSync(path.join(__dirname, '../../client-readable', file), 'utf8');
 
 test('the quest-gate sites are served as mirrored; only the full kungfu names are patched', () => {
-  assert.deepEqual(PATCHES.map(p => p.id), ['kf-tab-dugu', 'kf-tab-gl18', 'gl18-title', 'power-gl18', 'power-dugu', 'kf-tab-wrap']);
+  assert.deepEqual(PATCHES.map(p => p.id), ['kf-tab-dugu', 'kf-tab-gl18', 'gl18-title', 'power-gl18', 'power-dugu', 'kf-tab-wrap', 'no-gtm-portal', 'no-gtm-choi', 'no-gtm-auto']);
   const patcher = createPatcher({ enabled: true, warn: (m) => assert.fail('no warning expected: ' + m) });
   // The quest-gate call sites survive the patching untouched.
   for (const [file, site] of READABLE_SITES) assert.equal(count(patcher.apply(file, readable(file), 'readable').text, site), 1, site);
   for (const [file, site] of ORIGINAL_SITES) assert.equal(count(patcher.apply(file, mirror(file), 'original').text, site), 1, site);
   // Every kungfu-name patch matches exactly once in the form it targets, and the full names are served.
   for (const file of patcher.files) {
+    if (file.startsWith('web:')) continue; // the tracker patches: their own test below
     const css = file.endsWith('.css'), text = css ? mirror(file) : readable(file);
     const out = patcher.apply(file, text, css ? undefined : 'readable');
     assert.equal(out.applied.length, PATCHES.filter(p => p.file === file).length, file);
@@ -104,6 +108,20 @@ test('the quest-gate sites are served as mirrored; only the full kungfu names ar
     const text = readable(file);
     assert.equal(count(text, site), 1, site);
     if (!patcher.files.includes(file)) assert.deepEqual(patcher.apply(file, text, 'readable'), { text, applied: [], etag: null }, file);
+  }
+});
+
+test('the three mirrored pages are served without Google Tag Manager or the Facebook Pixel', () => {
+  const patcher = createPatcher({ enabled: true, warn: (m) => assert.fail('no warning expected: ' + m) });
+  for (const [id, file] of Object.entries(TRACKER_PAGES)) {
+    const text = page(file);
+    assert.match(text, /googletagmanager\.com\/gtm\.js/, file + ' mirror still holds the tag');
+    const out = patcher.apply('web:' + file, text);
+    assert.deepEqual(out.applied, [id], file);
+    // /choi/ keeps its inert click shim, which only names the GTM host in a stack-trace test.
+    const rest = out.text.replace(/\/googletagmanager\\\.com\//g, '');
+    assert.doesNotMatch(rest, TRACKERS, file);
+    assert.equal(text.length - out.text.length, PATCHES.find((p) => p.id === id).find.length, file + ': only the two tag lines go');
   }
 });
 
@@ -204,6 +222,13 @@ test('a real server reports the features at login and serves the client with onl
       assert.match(onRes.headers.get('etag'), /^"vlcm-r-[0-9a-f]{20}"$/);
       if (on === off) assert.equal(onRes.headers.get('etag'), offRes.headers.get('etag'), 'same bytes, same ETag');
       else assert.notEqual(onRes.headers.get('etag'), offRes.headers.get('etag'), 'other bytes, other ETag');
+    }
+    // The pages carry no tracker with the layer on, and the mirrored tag with it off.
+    for (const route of ['/', '/choi/', '/auto/']) {
+      const on = await (await fetch('http://127.0.0.1:41711' + route)).text();
+      const off = await (await fetch('http://127.0.0.1:41712' + route)).text();
+      assert.doesNotMatch(on.replace(/\/googletagmanager\\\.com\//g, ''), TRACKERS, route);
+      assert.match(off, /googletagmanager\.com\/gtm\.js/, route + ' unpatched with CLIENT_PATCHES=0');
     }
     // An unpatched file is identical on both servers.
     const other = 'v/7c1bebf98598/src/chunk-BL6TMPPL.js';

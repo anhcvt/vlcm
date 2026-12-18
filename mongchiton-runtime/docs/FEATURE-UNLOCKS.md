@@ -86,6 +86,13 @@ title (chunk-TT4VHDC7) and the two lực chiến lines (chunk-E7IVD3HZ); they ar
 patches target the readable client only. `kungfu.css` lets a tab button wrap to two lines, since the
 80 px nowrap button is why the client shortened the names.
 
+**No third-party trackers** (user decision, 2026-12-18). The three pages outside the CDN
+(`client/h5.mongchiton.vn/index.html`, `choi/index.html`, `auto/index.html`) go through the same
+layer under the key `web:<path>`. Their Google Tag Manager tag (`GTM-WDRFDZDH`, which loads the
+Facebook Pixel) and the `gtag`/`dataLayer` stub are dropped (`no-gtm-portal`, `no-gtm-choi`,
+`no-gtm-auto`); nothing else in the client calls them. The `/choi/` click shim that only acts on
+listeners added from googletagmanager.com is left in place, inert.
+
 ## Level gates
 
 All are checked by the client itself and, where the server has the system, again by the server.

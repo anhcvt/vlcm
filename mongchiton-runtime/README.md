@@ -238,6 +238,9 @@ Tắt game server và sao lưu file state trước khi nạp.
 
 ## Changelog
 
+**2026-12-18: no third-party trackers**
+- **Google Tag Manager and the Facebook Pixel are gone from the pages** (`client-patches.cjs`, user decision): the mirrored portal, `/choi/` and `/auto/` pages loaded the publisher's GTM container, which in turn loaded the Facebook Pixel. The two tag lines are dropped at serve time (patches `no-gtm-portal`, `no-gtm-choi`, `no-gtm-auto`, keyed `web:<path>`), so the browser only talks to this server. `client/` is untouched; `CLIENT_PATCHES=0` serves the pages with the tags again.
+
 **2026-12-11: readable original client**
 - **The client JS is served readable** (decision D5): `client-readable/v/7c1bebf98598/src/` holds all 316 files of the mirror's `src/` (`main.js`, `auto-main.js`, every chunk, `features/`, `res/tse.worker.js`). Each string-table call is replaced by the string the client's own decoder returns, the decoder and table are deleted, `o["x"]` is written as `o.x`, hex numbers as decimal, and prettier formats the file. There are no hand edits and no renames. 189,967 strings are inlined and 608 decoder functions removed. `CLIENT_READABLE=0` serves the obfuscated mirror again.
 - **Reproducible and verified:** `server/scripts/deobfuscate-client.cjs` (`npm run client:readable`, `:check`) uses acorn 8.19.0 and prettier 3.10.2, pinned in `devDependencies`. `server/scripts/verify-readable-client.cjs` (`npm run client:verify`) shares no code with it. It decodes every table entry with its own base64 reader instead of `vm`, and requires AST equality with the original (316/316), identical imports/exports/dynamic imports, no decoder left, and `manifest.json` hashes that match. `readable-client.test.cjs` runs it, with negative cases.
